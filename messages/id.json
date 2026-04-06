@@ -1,0 +1,682 @@
+{
+  "setting": {
+    "maintenance": "Pemeliharaan"
+  },
+  "loginModal": {
+    "username": "Nama pengguna",
+    "password": "Kata sandi",
+    "retypePassword": "Ulangi Kata Sandi",
+    "email": "Email",
+    "phone": "Telepon",
+    "login": "Masuk",
+    "register": "Daftar",
+    "registerNow": "DAFTAR SEKARANG",
+    "alreadyHaveAccount": "Sudah punya akun?",
+    "dontHaveAccount": "Belum punya akun?",
+    "forgetPassword": "Lupa Kata Sandi?",
+    "loginNow": "MASUK SEKARANG",
+    "required": "Wajib diisi",
+    "invalidEmail": "Email tidak valid",
+    "passwordMin": "Kata sandi minimal 6 karakter",
+    "passwordNotMatch": "Kata sandi tidak cocok",
+    "usernameRequired": "Nama pengguna wajib diisi",
+    "validation": {
+      "invalidUsername": "Nama pengguna tidak valid. Gunakan 6–29 huruf/angka, tanpa spasi atau simbol.",
+      "invalidPassword": "Kata sandi minimal 6 karakter, dapat berisi huruf/angka/simbol, tanpa spasi, peka huruf besar-kecil.",
+      "confirmPasswordMismatch": "Konfirmasi Kata Sandi tidak cocok dengan Kata Sandi.",
+      "invalidEmailFormat": "Format email tidak valid. Harap masukkan alamat yang valid (mis., nama@contoh.com).",
+      "invalidPhone": "Nomor telepon tidak valid. Gunakan hanya angka, tanpa spasi atau simbol."
+    },
+    "errors": {
+      "loginFailed": "Gagal masuk. Harap periksa informasi Anda dan coba lagi.",
+      "loginFailedModal": "Gagal masuk. Harap periksa informasi Anda dan coba lagi.",
+      "registerFailed": "Informasi pendaftaran tidak valid. Harap periksa informasi Anda dan coba lagi.",
+      "successMessage": "Lencana baru telah diterbitkan"
+    }
+  },
+  "Header": {
+    "home": "Game teratas",
+    "login": "Masuk",
+    "register": "Daftar",
+    "withdraw": "Penarikan",
+    "deposit": "Deposit",
+    "sport": "Olahraga",
+    "live-casino": "Kasino",
+    "slots": "Slot",
+    "lottery": "Lotere",
+    "cock-fight": "Sabung Ayam",
+    "fishing": "Memancing",
+    "quick-game": "Game Cepat",
+    "promotion": "Promosi"
+  },
+  "bottomTabs": {
+    "home": "Beranda",
+    "jackpot": "Jackpot",
+    "sport": "Olahraga",
+    "promotions": "Promosi",
+    "account": "Akun"
+  },
+  "common": {
+    "searchGames": "Cari game"
+  },
+  "fishing": {
+    "selectProvider": "PILIH PENYEDIA"
+  },
+  "slots": {
+    "selectProvider": "PILIH PENYEDIA",
+    "loadMore": "Muat lebih banyak",
+    "playNow": "Main sekarang"
+  },
+  "confirmPasswordWithdrawModal": {
+    "title": "Konfirmasi Penarikan",
+    "description": "Harap masukkan kata sandi Anda untuk mengonfirmasi penarikan.",
+    "passwordLabel": "Kata sandi",
+    "passwordPlaceholder": "Masukkan kata sandi Anda",
+    "withdrawButton": "Tarik"
+  },
+  "withdraw": {
+    "errors": {
+      "fetchMethods": "Terjadi kesalahan saat mengambil metode penarikan",
+      "missingFields": "Tidak ada kolom yang diperlukan untuk penarikan",
+      "invalidAmount": "Jumlah penarikan harus lebih besar dari 0",
+      "creationFailed": "Terjadi kesalahan saat membuat permintaan penarikan",
+      "passwordCheck": "Ada beberapa hal yang salah"
+    },
+    "success": {
+      "requestCreated": "Permintaan penarikan berhasil dibuat"
+    }
+  },
+  "warningWithdrawModal": {
+    "message": "Anda harus menyelesaikan jumlah taruhan sebesar",
+    "message_more_info": "Silakan hubungi CS kami jika diperlukan untuk memeriksa Turnover Anda.",
+    "okButton": "OK",
+    "cancelButton": "Batalkan pesanan",
+    "message2": "untuk dapat melakukan penarikan."
+  },
+  "warningDepositModal": {
+    "message1": "Anda tidak dapat melakukan deposit karena persyaratan taruhan belum terpenuhi.",
+    "message2": "Jika Anda melanjutkan deposit, saldo Anda akan direset menjadi 0.",
+    "message3": "Apakah Anda yakin ingin melanjutkan?",
+    "pendingDepositMessage": "Anda memiliki deposit tertunda dengan promosi bonus 100%. Apakah Anda yakin ingin menghapus promosi & membuat transaksi baru?",
+    "okButton": "Mengonfirmasi",
+    "cancelButton": "Membatalkan"
+  },
+  "userInfo": {
+    "sidebar": {
+      "deposit": "Deposit",
+      "withdraw": "Penarikan",
+      "history": "Riwayat Taruhan",
+      "account": "Akun",
+      "transaction": "Riwayat Transaksi",
+      "logout": "Keluar",
+      "connect": "Hubungkan Akun Resmi",
+      "provideBankAccount": "Harap berikan informasi rekening bank terverifikasi Anda saat melakukan Deposit atau Penarikan untuk memastikan manfaat Anda terlindungi sepenuhnya."
+    },
+    "personalInfo": {
+      "title": "Informasi Pribadi",
+      "pageTitle": "INFORMASI PRIBADI",
+      "changePassword": "Ubah Kata Sandi",
+      "withdrawAccount": "Akun Penarikan",
+      "bankAccount": "Rekening Bank",
+      "userName": "Nama pengguna",
+      "displayName": "Nama tampilan",
+      "email": "Email",
+      "phoneNumber": "Nomor telepon",
+      "withdrawalBank": "Bank penarikan",
+      "withdrawalAccountNumber": "Nomor rekening penarikan",
+      "accountName": "Nama akun",
+      "confidentialityMessage": "Semua informasi Anda di KAYA789 dijaga kerahasiaannya dengan ketat.",
+      "requestToUpdate": "Ajukan Permintaan Perbarui",
+      "whyLinkBankTitle": "Mengapa saya perlu menautkan rekening bank saya?",
+      "whyLinkBankReason1": "Informasi bank Anda dijaga kerahasiaannya dengan ketat.",
+      "whyLinkBankReason2": "Menambahkan rekening bank berfungsi untuk memverifikasi informasi Anda dan melindungi Anda dari aktivitas penipuan.",
+      "whyLinkBankReason3": "Harap berikan informasi akun yang akurat dan periksa kembali dengan teliti."
+    },
+    "changePassword": {
+      "pageTitle": "UBAH KATA SANDI",
+      "loginPassword": "Kata sandi masuk",
+      "withdrawalPassword": "Kata sandi penarikan",
+      "currentPassword": "Kata sandi saat ini",
+      "currentPasswordPlacehoder": "Masukkan kata sandi saat ini",
+      "newPassword": "Kata sandi baru",
+      "newPasswordPlacehoder": "Masukkan kata sandi baru",
+      "confirmPassword": "Konfirmasi kata sandi baru",
+      "changePassword": "Perbarui Kata Sandi",
+      "changePasswordSuccess": "Berhasil mengubah kata sandi!",
+      "changePasswordError": "Gagal mengubah kata sandi. Harap periksa formatnya atau hubungi tim dukungan kami",
+      "changeWithdrawPasswordSuccess": "Berhasil mengubah kata sandi!",
+      "changeWithdrawPasswordError": "Gagal mengubah kata sandi. Harap periksa formatnya atau hubungi tim dukungan kami"
+    },
+    "withdrawAccount": {
+      "title": "Bank",
+      "titleHeader": "PENARIKAN",
+      "selectDestination": "Tujuan Penarikan",
+      "amount": "Jumlah",
+      "minWithdraw": "Penarikan Minimum Rp 50,000",
+      "withdraw": "Tarik",
+      "withdrawalBank": "Bank penarikan",
+      "withdrawalAccountNumber": "Nomor rekening penarikan",
+      "accountName": "Nama Pemilik Bank",
+      "confidentialityMessage": "Semua informasi Anda di KAYA789 dijaga kerahasiaannya dengan ketat.",
+      "requestToUpdate": "Ajukan Permintaan Perbarui",
+      "whyLinkBankTitle": "Mengapa saya perlu menautkan rekening bank saya?",
+      "whyLinkBankReason1": "Informasi bank Anda dijaga kerahasiaannya dengan ketat.",
+      "whyLinkBankReason2": "Menambahkan rekening bank berfungsi untuk memverifikasi informasi Anda dan melindungi Anda dari aktivitas penipuan.",
+      "whyLinkBankReason3": "Harap berikan informasi akun yang akurat dan periksa kembali dengan teliti.",
+      "pleaseSelectMethod": "Harap pilih metode penarikan",
+      "quickAmounts": {
+        "50k": "50,000",
+        "75k": "75,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "300k": "300,000",
+        "400k": "400,000",
+        "500k": "500,000"
+      },
+      "validation": {
+        "minimumWithdraw": "Jumlah penarikan harus antara {min} IDR dan {max} IDR.",
+        "maximumWithdraw": "Jumlah penarikan harus antara {min} IDR dan {max} IDR.",
+        "insufficientBalance": "Jumlah penarikan melebihi saldo yang tersedia"
+      }
+    },
+    "deposit": {
+      "titleHeader": "DEPOSIT",
+      "bank": "Bank",
+      "qrCode": "Kode QR",
+      "eWallet": "E-wallet",
+      "bankAndEwallet": "Bank / E-wallet",
+      "qrisDeposit": "Qris Deposit",
+      "wallet": "Dompet",
+      "selectBankAccount": "Pilih Rekening Bank",
+      "selectYourBankAccount": "PILIH REKENING BANK ANDA",
+      "selectDestinationAccount": "PILIH REKENING TUJUAN",
+      "destinationAccount": "Rekening Tujuan",
+      "originalAccount": "Rekening Asal",
+      "amount": "Jumlah",
+      "promotion": "Promosi (Opsional)",
+      "note": "Catatan",
+      "getQRCode": "Dapatkan Kode QR",
+      "createQRCode": "Buat Kode QR",
+      "selectEWallet": "Pilih E-wallet",
+      "chooseEWallet": "Pilih E-Wallet",
+      "maintenanceTitle": "Dalam Perbaikan",
+      "maintenanceDescription": "Demi keamanan dan layanan yang lebih baik, fitur ini sedang dalam perbaikan. Kami bekerja untuk mengembalikannya secepat mungkin.",
+      "yourBankAccount": "Rekening Bank Anda",
+      "pleaseSelectMethod": "Harap pilih metode deposit",
+      "minAmountPlaceholder": "Setoran minimum Rp. 10.000",
+      "transferImage": "Gambar Transfer",
+      "dropImageHereOr": "Letakkan gambar di sini atau",
+      "browseFiles": "Pilih file",
+      "uploadCompleted": "Unggah selesai",
+      "addNote": "Tambahkan Catatan (Opsional)",
+      "notePlaceholder": "Masukkan catatan Anda",
+      "deposit": "Deposit",
+      "select": "Pilih",
+      "noPromotion": "Tidak ada promosi tersedia",
+      "quickAmounts": {
+        "300k": "300,000",
+        "400k": "400,000",
+        "50k": "50,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "500k": "500,000"
+      },
+      "status": {
+        "online": "Online",
+        "offline": "Offline",
+        "maintenance": "Perbaikan"
+      },
+      "qrCodeInfo": {
+        "title": "INFORMASI PEMEGANG AKUN",
+        "amount": "Jumlah",
+        "bank": "Bank",
+        "eWallet": "E-Wallet",
+        "destinationAccount": "Rekening Tujuan",
+        "accountNumber": "Nomor Rekening",
+        "transactionId": "ID Transaksi",
+        "transactionCode": "Kode transaksi",
+        "bankName": "Nama Bank",
+        "accountName": "Nama Akun",
+        "content": "Isi",
+        "copy": "Salin",
+        "makeTransaction": "Lakukan transaksi baru"
+      },
+      "promotionOptions": {
+        "select": "Pilih",
+        "welcomeBonus": "Bonus Selamat Datang",
+        "depositBonus": "Bonus Deposit"
+      },
+      "eWalletOptions": {
+        "searchPlaceholder": "Cari E-wallet..."
+      },
+      "validation": {
+        "minimumDeposit": "Jumlah deposit harus antara {min} IDR dan {max} IDR.",
+        "minimumDepositPromotion": "Minimum deposit untuk mengikuti promosi ini adalah {min} IDR. Deposit di bawah jumlah ini tidak memenuhi syarat untuk mendapatkan bonus.",
+        "minimumDepositQrcode": "Jumlah deposit harus antara {min} IDR dan {max} IDR."
+      }
+    },
+    "bettingHistory": {
+      "title": "RIWAYAT TARUHAN",
+      "subtitle": "Riwayat hanya ditampilkan untuk 24 jam terakhir.",
+      "copySuccess": "ID Taruhan disalin",
+      "columns": {
+        "time": "Waktu",
+        "betId": "ID Taruhan",
+        "game": "Permainan",
+        "betAmount": "Jumlah Taruhan",
+        "winLose": "Menang/Kalah",
+        "rewards": "Hadiah"
+      },
+      "emptyMessage": "Riwayat taruhan kosong",
+      "emptySubMessage": "Anda belum memasang taruhan apa pun di sistem",
+      "betNow": "Pasang Taruhan Sekarang"
+    },
+    "transactionHistory": {
+      "title": "RIWAYAT TRANSAKSI",
+      "subtitle": "Riwayat hanya ditampilkan untuk 24 jam terakhir.",
+      "filters": {
+        "selectTransactionType": "PILIH JENIS TRANSAKSI",
+        "selectStatus": "PILIH STATUS",
+        "transactionType": "Jenis Transaksi",
+        "status": "Status",
+        "all": "Semua"
+      },
+      "columns": {
+        "transactionId": "ID Transaksi",
+        "time": "Waktu",
+        "amount": "Jumlah",
+        "transactionType": "Jenis Transaksi",
+        "paymentMethod": "Metode Pembayaran",
+        "status": "Status"
+      },
+      "status": {
+        "init": "Inisialisasi",
+        "successful": "Berhasil",
+        "fail": "Gagal",
+        "waiting": "Tertunda"
+      },
+      "transactionTypes": {
+        "deposit": "Deposit",
+        "withdraw": "Penarikan",
+        "promo": "Promosi",
+        "cashback": "Cashback",
+        "luckyWheel": "Roda Keberuntungan",
+        "minigame": "Minigame"
+      },
+      "paymentMethods": {
+        "banking": "Perbankan",
+        "eWallet": "EWallet",
+        "bankTransfer": "Transfer Bank",
+        "qr": "Kode QR",
+        "wallet": "Dompet",
+        "luckyWheel": "Roda Keberuntungan"
+      },
+      "emptyMessage": "Riwayat transaksi kosong",
+      "emptySubMessage": "Anda belum melakukan transaksi apa pun di sistem",
+      "depositNow": "Deposit Sekarang"
+    }
+  },
+  "Footer": {
+    "description": "DUBAI789 adalah bandar taruhan terkemuka dan terpercaya di Eropa, menawarkan produk taruhan berkualitas tinggi seperti Olahraga, Live Casino, Lotere, Keno, dan lainnya...",
+    "sections": {
+      "brand": "KAYA789",
+      "information": "INFORMASI",
+      "supportLinks": "DUKUNGAN & TAUTAN"
+    },
+    "brand": {
+      "aboutUs": "Tentang Kami",
+      "privacyPolicy": "Kebijakan Privasi",
+      "terms": "Syarat & Ketentuan"
+    },
+    "information": {
+      "promotion": "Promosi",
+      "news": "Berita",
+      "faq": "FAQ"
+    },
+    "news": {
+      "news": "Berita",
+      "bettingTips": "Tips Taruhan",
+      "letteryPrediction": "Prediksi Lotere",
+      "publishedOn": "Diterbitkan pada",
+      "detail": "Detail",
+      "category": "Kategori",
+      "categories": {
+        "announcement": "Pengumuman",
+        "promotion": "Promosi",
+        "update": "Pembaruan",
+        "event": "Acara"
+      },
+      "articles": {
+        "whatIsCashOut": "Apa Itu Cash Out - Mengungkap Kebenaran Di Baliknya",
+        "bettingTipsStrategies": "Tips dan Strategi Taruhan yang Penting",
+        "platformUpdates2024": "Pembaruan Platform dan Fitur Baru 2024",
+        "upcomingTournaments": "Turnamen dan Acara Mendatang",
+        "maintenanceAnnouncement": "Pengumuman Pemeliharaan Terjadwal",
+        "newBonusCampaigns": "Kampanye Bonus Baru Tersedia",
+        "systemImprovements": "Peningkatan Kinerja Sistem",
+        "specialCompetitions": "Kompetisi Khusus Bulan Ini"
+      },
+      "detailPage": {
+        "articleNotFound": "Artikel Tidak Ditemukan",
+        "articleNotFoundDescription": "Artikel yang Anda cari tidak ada.",
+        "author": "Tim KAYA789",
+        "readTime": "menit baca",
+        "whatIsCashOut": {
+          "title": "Apa Itu Cash Out - Mengungkap Waktu Tepat untuk Menggunakan Fitur Ini",
+          "intro": "Cash out adalah fitur penting saat bertaruh pada olahraga. Di KAYA789, pengguna dapat secara fleksibel menarik dana mereka lebih awal sebelum pertandingan berakhir. Jadi, kapan sebaiknya dan kapan sebaiknya tidak menggunakan metode ini? Para ahli akan membagikan wawasan terperinci dalam artikel ini.",
+          "definition": "Apa itu cash out?",
+          "definitionContent": "Ini adalah fitur penting dan populer di bidang taruhan olahraga online. Secara sederhana, pengguna dapat menarik dana mereka sebelum pertandingan selesai. Cash out diintegrasikan oleh banyak bandar taruhan modern untuk membantu meminimalkan risiko atau mengunci keuntungan ketika peluang yang sesuai muncul. Alih-alih menunggu sampai pertandingan berakhir untuk mengetahui hasilnya, pengguna dapat secara proaktif mengakhiri taruhan mereka lebih awal.",
+          "howItWorks": "Bagaimana Cara Kerja Cash Out?",
+          "howItWorksContent": "Ketika Anda memasang taruhan, bandar taruhan akan menawarkan Anda nilai cash out yang berubah sepanjang acara. Nilai ini naik dan turun berdasarkan seberapa besar kemungkinan taruhan Anda menang pada setiap saat.",
+          "example": "Misalnya, jika Anda bertaruh pada tim sepak bola untuk menang dan mereka mencetak gol awal, nilai cash out Anda akan meningkat. Jika tim lawan mencetak gol, nilai cash out Anda akan menurun.",
+          "whenToUse": "Kapan Sebaiknya Anda Menggunakan Cash Out?",
+          "whenToUseContent": "Ada beberapa skenario di mana menggunakan cash out mungkin bermanfaat:",
+          "whenToUseList": [
+            "Ketika Anda ingin menjamin keuntungan",
+            "Ketika Anda ingin meminimalkan kerugian potensial",
+            "Ketika situasi berubah selama acara",
+            "Ketika Anda membutuhkan uang segera"
+          ],
+          "importantNote": "Namun, penting untuk diingat bahwa nilai cash out biasanya lebih rendah dari potensi pembayaran penuh, jadi Anda harus menggunakan fitur ini secara strategis.",
+          "proTip": "Jangan selalu melakukan cash out pada tanda pertama keuntungan. Terkadang layak menunggu potensi penuh dari taruhan Anda untuk direalisasikan. Pertimbangkan rasio risiko-hadiah sebelum membuat keputusan Anda.",
+          "additionalInfo": "Ketika menempatkan taruhan pada pertandingan apa pun, sistem terus memantau perkembangan dan memperbarui jumlah pengembalian yang sesuai jika memilih untuk melakukan cash out. Jumlah ini akan berubah berdasarkan odds saat ini, situasi pertandingan, dan waktu. Jika investor berada dalam posisi menang, jumlah pengembalian akan lebih tinggi, dan sebaliknya.",
+          "types": "Di KAYA789, fitur ini dibagi menjadi dua bentuk: cash out penuh atau cash out parsial. Dengan cash out penuh, seluruh taruhan diselesaikan pada saat cash out. Cash out parsial memungkinkan pengguna untuk menarik sebagian dana mereka sambil menyimpan sisanya untuk terus bermain."
+        },
+        "bettingTips": {
+          "title": "Tips dan Strategi Taruhan yang Penting untuk Pemula",
+          "intro": "Pelajari strategi taruhan fundamental yang perlu diketahui setiap pemula...",
+          "content": "Isi artikel lengkap di sini..."
+        }
+      }
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "categories": {
+        "all": "Semua",
+        "registration": "Pendaftaran",
+        "account": "Akun",
+        "deposit": "Deposit",
+        "withdrawal": "Penarikan"
+      }
+    },
+    "support": {
+      "handle": "@KAYA789",
+      "email": "support@KAYA789.com",
+      "liveChat": "Live Chat"
+    },
+    "copyright": "©2025 KAYA 789. Semua hak dilindungi"
+  },
+  "Support": {
+    "title": "DUKUNGAN",
+    "informationCenter": "Pusat Informasi",
+    "quickConnect": "Atau hubungkan dengan cepat ke KORA 161 melalui saluran",
+    "channels": {
+      "liveChat": {
+        "title": "Live Chat",
+        "subtitle": "Mengobrol dengan kami"
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@KAYA789"
+      },
+      "gmail": {
+        "title": "Gmail",
+        "email": "support@KORA.com"
+      },
+      "facebook": {
+        "title": "Facebook"
+      },
+      "youtube": {
+        "title": "YouTube"
+      },
+      "tiktok": {
+        "title": "TikTok"
+      }
+    }
+  },
+  "InformationCenter": {
+    "title": "Pusat Bantuan",
+    "menu": {
+      "aboutUs": "Tentang Kami",
+      "privacyPolicy": "Kebijakan Privasi",
+      "termsCondition": "Syarat & Ketentuan",
+      "registrationInstructions": "Petunjuk Pendaftaran",
+      "InformationCenter": "Pusat Informasi"
+    },
+    "quickConnect": "Terhubung dengan kami"
+  },
+  "Transaction": {
+    "title": "TRANSAKSI"
+  },
+  "Account": {
+    "title": "Akun",
+    "balance": "0.0",
+    "username": "Epkfvhe35",
+    "menu": {
+      "deposit": "Deposit",
+      "withdraw": "Penarikan",
+      "transactionHistory": "Riwayat Transaksi",
+      "bettingHistory": "Riwayat Taruhan",
+      "logout": "Keluar",
+      "changePassword": "Ubah Kata Sandi",
+      "language": "Bahasa:",
+      "selectLanguage": "PILIH BAHASA",
+      "support": "Pusat Bantuan"
+    },
+    "depositMethods": {
+      "bank": "Bank",
+      "qrCode": "Kode QR",
+      "eWallet": "E-wallet",
+      "wallet": "Dompet"
+    },
+    "withdrawMethods": {
+      "bank": "Bank"
+    }
+  },
+  "addbankaccount": {
+    "subtitle": "Mohon tambahkan rekening bank untuk mengaktifkan deposit dan penarikan.",
+    "yourbankaccount": "Rekening bank Anda",
+    "selectBankName": "Pilih nama Bank",
+    "yourname": "Nama Anda",
+    "enteryourname": "Masukkan nama akun Anda",
+    "youraccountnumber": "Nomor rekening Anda",
+    "enteryouraccountnumber": "Masukkan nomor rekening Bank",
+    "withdrawalpassword": "Kata sandi penarikan",
+    "enterwithdrawalpassword": "Masukkan kembali kata sandi penarikan",
+    "confirmwithdrawalpassword": "Konfirmasi kata sandi penarikan",
+    "enterconfirmwithdrawalpassword": "Masukkan kembali kata sandi penarikan",
+    "continue": "Lanjutkan",
+    "confirmTitle": "Mohon periksa kembali semua informasi yang diberikan dengan saksama. Setelah dikonfirmasi, tindakan ini tidak dapat dibatalkan dan data akan dikirimkan untuk diproses.",
+    "confirmSubtitle": "",
+    "bankName": "Nama bank",
+    "bankOwnerName": "Nama pemilik bank",
+    "bankAccountNumber": "Nomor rekening bank",
+    "goBack": "Kembali",
+    "confirm": "Konfirmasi",
+    "validation": {
+      "required": "Wajib diisi",
+      "passwordMinLength": "Kata sandi minimal 6 karakter, dapat berisi huruf/angka/simbol, tanpa spasi, peka huruf besar-kecil, dan hindari kata sandi umum",
+      "confirmPasswordMismatch": "Konfirmasi Kata Sandi tidak cocok dengan Kata Sandi.",
+      "bankSelectionRequired": "Pilihan bank wajib diisi"
+    },
+    "addBankAccountSuccess": "Rekening bank berhasil ditambahkan",
+    "addBankAccountError": "Gagal menyimpan informasi rekening bank. Harap coba lagi nanti.",
+    "emptyBankList": "Kosong",
+    "submitting": "Mengirim..."
+  },
+  "aboutUs": {
+    "title": "TENTANG KAYA789",
+    "header": {
+      "about": "TENTANG KAMI",
+      "privacyPolicy": "KEBIJAKAN PRIVASI",
+      "termsCondition": "SYARAT & KETENTUAN",
+      "registrationInstructions": "PETUNJUK PENDAFTARAN"
+    },
+    "navigation": {
+      "aboutKAYA789": "Tentang KAYA789",
+      "aboutUs": "Tentang kami",
+      "privacyPolicy": "Kebijakan privasi",
+      "termsCondition": "Syarat & Ketentuan"
+    },
+    "faq": {
+      "registrationGuide": {
+        "title": "PANDUAN PENDAFTARAN AKUN BARU",
+        "content": "<p>Daftar akun Kora161 sekarang dan nikmati layanan taruhan online terkemuka di Eropa.</p><p>Dengan beragam pilihan hiburan, mulai dari taruhan olahraga hingga kasino, keno, dan ratusan permainan slot baru... beserta promosi besar-besaran.</p><p>Kami yakin akan memberikan Anda pengalaman luar biasa yang tak tertandingi oleh bandar taruhan lain.</p><h3><strong>Langkah 1: Di halaman utama Kora161, silakan klik bagian DAFTAR di pojok kanan atas layar.</strong></h3><h3><strong>Langkah 2: Isi semua detail.</strong></h3><ul><li><strong>• Nama Pengguna:</strong> Minimal 6 karakter.</li><li><strong>• Kata Sandi/Konfirmasi Kata Sandi:</strong> Minimal 6 karakter.</li><li><strong>• Nomor Telepon:</strong> Masukkan nomor telepon yang benar untuk verifikasi saat menarik dana.</li></ul><p>Silakan klik tombol DAFTAR. Dalam beberapa detik, sistem akan otomatis mendaftar dan memasukkan Anda ke akun Kora161 Anda.</p><p><strong>Catatan:</strong> Pastikan Anda cukup umur dan mampu bertanggung jawab saat mendaftar sebagai anggota di Kora161.</p>"
+      }
+    },
+    "sections": {
+      "subtitle": "KAYA789 – MENDIFINISIKAN KELAS DALAM DUNIA TARUHAN MODERN",
+      "description": "Di era hiburan digital saat ini, KAYA789 lebih dari sekadar platform taruhan – ini adalah ekosistem lengkap di mana teknologi, kecepatan, dan pengalaman pengguna menjadi pusat perhatian. Kami menciptakan ruang yang adil, transparan, dan dioptimalkan untuk pemain sejati.",
+      "mission": "MISI KAMI – MEREVOLUSI TARUHAN ONLINE",
+      "missionDescription": "Ini bukan lagi hanya tentang keberuntungan – setiap taruhan di KAYA789 adalah perjalanan menuju kemenangan, didukung oleh sistem yang canggih, aman, dan sangat cepat.",
+      "vision": "VISI KAMI – MEMIMPIN ERA TARUHAN 4.0",
+      "visionDescription": "Ini bukan lagi hanya tentang keberuntungan – setiap taruhan di KAYA789 adalah perjalanan menuju kemenangan, didukung oleh sistem yang canggih, aman, dan sangat cepat.",
+      "legality": {
+        "title": "1. Legalitas",
+        "content": "Berkomitmen untuk membangun pasar taruhan yang sehat dan legal di Vietnam, KAYA789 menjamin 100% legalitas, keandalan, dan deposit dan penarikan yang cepat bagi pelanggan."
+      },
+      "fairBetting": {
+        "title": "2. Taruhan yang Adil",
+        "content": "Diotorisasi oleh EGBA, KAYA789 adalah satu-satunya rumah taruhan Eropa dengan lisensi taruhan online di pasar Vietnam, memastikan bahwa semua transaksi deposit dan penarikan legal dan sesuai dengan hukum keuangan."
+      },
+      "quickTransactions": {
+        "title": "3. Deposit dan Penarikan Cepat",
+        "content": "Proses otomatis menangani semua transaksi deposit dan penarikan dengan cepat. Deposit selesai dalam 2 menit, dan penarikan diproses dalam 5 menit."
+      },
+      "security": {
+        "title": "4. Platform Keamanan",
+        "content": "Dalam pergeseran informasi ke EGBA, KAYA789 menjamin bahwa semua informasi mengenai akun pengguna dan transaksi dijaga kerahasiaannya dengan ketat. Selain itu, KAYA789 menjamin bahwa tidak ada pihak ketiga, termasuk penyedia layanan internet, yang dapat memahami pesan terenkripsi."
+      },
+      "professionalStaff": {
+        "title": "5. Staf Profesional",
+        "content": "Dilatih dengan standar Eropa, tim layanan pelanggan KAYA789 tersedia 24/7 untuk membantu pertanyaan Anda. Yang lebih penting, staf dukungan KAYA789 memberikan panduan dari perwakilan layanan pelanggan kami. Selain itu, Anda dapat menghubungi kami melalui dukungan melalui Live chat atau Telegram."
+      }
+    },
+    "promotion": {
+      "bigBets": "TARUHAN BESAR",
+      "biggerWin": "KEMENANGAN LEBIH BESAR",
+      "title": "PROMOSI",
+      "maximumReward": "Hadiah Maksimum",
+      "numberOfBetting": "Jumlah putaran taruhan",
+      "rounds": "Putaran",
+      "comingSoon": "Segera hadir",
+      "dailyBonus": {
+        "title": "BONUS HARIAN",
+        "subtitle": "TANPA BATAS",
+        "description": "HINGGA 10%",
+        "details": "BONUS HARIAN TANPA BATAS HINGGA 10%",
+        "validUntil": "Berlaku hingga"
+      },
+      "weeklyDeposit": {
+        "title": "35%",
+        "subtitle": "BONUS DEPOSIT",
+        "description": "MINGGUAN",
+        "details": "BONUS HARIAN TANPA BATAS HINGGA 35%",
+        "validUntil": "Berlaku hingga"
+      },
+      "vipCashback": {
+        "title": "VIP 1.1%",
+        "subtitle": "CASHBACK SUPER",
+        "description": "TANPA BATAS",
+        "details": "BONUS HARIAN TANPA BATAS HINGGA 10%",
+        "validUntil": "Berlaku hingga"
+      },
+      "dailyBonus2": {
+        "title": "BONUS HARIAN",
+        "subtitle": "TANPA BATAS",
+        "description": "HINGGA 10%",
+        "details": "BONUS HARIAN TANPA BATAS HINGGA 10%",
+        "validUntil": "Berlaku hingga"
+      }
+    },
+    "privacyPolicy": {
+      "title": "KEBIJAKAN PRIVASI",
+      "intro": "Di KAYA789, privasi dan keamanan data Anda adalah prioritas utama kami. Kami berkomitmen untuk menciptakan lingkungan taruhan yang aman dan transparan.",
+      "dataSecurity": {
+        "title": "1. Keamanan Data",
+        "content": "• Detail akun Anda, riwayat taruhan, dan transaksi dilindungi dengan enkripsi canggih.\n• Pengguna harus mematuhi pedoman keamanan kami.\n• Penipuan atau penyalahgunaan sistem akan mengakibatkan penangguhan akun dan penyitaan bonus."
+      },
+      "dataUsage": {
+        "title": "2. Penggunaan Data",
+        "content": "• Data Anda digunakan untuk meningkatkan layanan, mempercepat transaksi, dan menyelesaikan masalah.\n• Semua data dienkripsi dan hanya diakses dengan izin Anda.\n• Staf kami terikat oleh perjanjian kerahasiaan yang ketat.\n• Jangan pernah berbagi informasi akun Anda dengan orang lain."
+      },
+      "disclaimer": {
+        "title": "3. Penafian",
+        "content": "• Kami tidak bertanggung jawab atas konten pihak ketiga.\n• Layanan kami tidak tersedia di yurisdiksi di mana taruhan dilarang.\n• Pengguna bertanggung jawab untuk mematuhi hukum setempat dan menerima risiko taruhan.\n• Jika terjadi ketidaksesuaian tampilan, data sistem resmi akan berlaku.\n• Kami berhak mengubah layanan tanpa pemberitahuan sebelumnya."
+      },
+      "byUsing": "Dengan menggunakan KAYA789, Anda menyetujui kebijakan dan syarat kami."
+    },
+    "termsCondition": {
+      "title": "SYARAT & KETENTUAN",
+      "intro": "Dengan menggunakan KAYA789, Anda mengonfirmasi bahwa Anda tidak menggunakan platform untuk tujuan ilegal apa pun di yurisdiksi Anda. Harap pahami hukum setempat Anda sebelum membuat akun.",
+      "eligibility": {
+        "title": "1. Kelayakan untuk Berpartisipasi",
+        "content": "Dengan menggunakan KAYA789, Anda mengonfirmasi bahwa Anda tidak menggunakan platform untuk tujuan ilegal apa pun di yurisdiksi Anda. Harap pahami hukum setempat Anda sebelum membuat akun."
+      },
+      "legalCompliance": {
+        "title": "2. Kepatuhan Hukum",
+        "content": "• Pengguna harus berusia 18 tahun atau lebih dan secara hukum mampu.\n• Akses oleh anak di bawah umur atau atas nama organisasi sangat dilarang.\n• Menyebarkan konten ilegal, negatif, atau diskriminatif tidak diizinkan.\n• Pengguna bertanggung jawab penuh untuk mematuhi hukum setempat mereka."
+      },
+      "userResponsibility": {
+        "title": "3. Tanggung Jawab Pengguna",
+        "subtitle": "KAYA789 menyambut pemain yang bertanggung jawab dan jujur:",
+        "content": "• Pahami risiko perjudian.\n• Jangan gunakan dana dari sumber ilegal atau untuk pencucian uang.\n• Jangan berbagi akun Anda dengan orang lain.\n• Jangan merusak sistem, menyabotase, atau mencuri data pengguna.\n• Karyawan, mitra, atau afiliasi tidak diizinkan untuk bermain untuk menghindari konflik kepentingan."
+      },
+      "accountRegistration": {
+        "title": "4. Pendaftaran Akun",
+        "content": "• Membuat akun berarti menyetujui semua syarat & ketentuan KAYA789.\n• Informasi pribadi harus lengkap, akurat, dan jujur.\n• Anda bertanggung jawab atas keamanan akun Anda – jangan pernah berbagi kredensial, bahkan dengan staf kami.\n• Kami berhak menolak, menangguhkan, atau memverifikasi akun apa pun jika ditemukan pelanggaran.\n• Verifikasi identitas mungkin diperlukan untuk memastikan kelayakan hukum."
+      },
+      "ourCommitment": {
+        "title": "5. Komitmen Kami:",
+        "content": "• Lindungi data Anda dengan sistem enkripsi canggih.\n• Tawarkan permainan yang adil, transparansi, dan promosi bernilai nyata.\n• Berhak memperbarui ketentuan kapan saja – pembaruan akan diposting di halaman utama kami."
+      },
+      "contentOwnership": {
+        "title": "6. Kepemilikan Konten & Hak Modifikasi",
+        "content": "• Semua konten dan data di KAYA789 dimiliki oleh perusahaan atau mitra berlisensi.\n• Kami dapat mengubah, membatasi, atau menangguhkan layanan kapan saja tanpa pemberitahuan.\n• Menyalin, mendistribusikan, atau menggunakan konten kami tanpa izin sangat dilarang.\n• Beberapa layanan mungkin dibatasi di wilayah tertentu karena batasan hukum.\n• Pengguna bertanggung jawab untuk tetap mengikuti syarat & ketentuan kami."
+      }
+    },
+    "aboutContent": {
+      "title": "KAYA789 – MENDIFINISIKAN KELAS DALAM DUNIA TARUHAN MODERN",
+      "description": "Di era hiburan digital saat ini, KAYA789 lebih dari sekadar platform taruhan – ini adalah ekosistem lengkap di mana teknologi, kecepatan, dan pengalaman pengguna menjadi pusat perhatian. Kami menciptakan ruang yang adil, transparan, dan dioptimalkan untuk pemain sejati.",
+      "mission": "MISI KAMI – MEREVOLUSI TARUHAN ONLINE",
+      "missionDescription": "Ini bukan lagi hanya tentang keberuntungan – setiap taruhan di KAYA789 adalah perjalanan menuju kemenangan, didukung oleh sistem yang canggih, aman, dan sangat cepat.",
+      "vision": "VISI KAMI – MEMIMPIN ERA TARUHAN 4.0",
+      "visionDescription": "Kami bertujuan untuk menjadi platform taruhan terintegrasi terkemuka di Asia – di mana hiburan, transaksi, dan permainan menyatu dalam satu sistem yang mulus.",
+      "payment": "METODE PEMBAYARAN FLEKSIBEL – KEAMANAN MAKSIMAL",
+      "paymentDescription": "Kami mendukung e-wallet dan transfer bank, semuanya dilindungi dengan teknologi enkripsi terbaru dan otentikasi multi-lapis – memastikan setiap transaksi cepat, aman, dan transparan.",
+      "products": "PRODUK BERAGAM – PENGALAMAN TANPA BATAS",
+      "sportsLine": "Olahraga: Odds kompetitif, cashback hingga 0,5%.",
+      "casinoLine": "Kasino: Antarmuka interaktif, dealer profesional.",
+      "gamesLine": "Permainan Kartu, Slot, Lotere: Pilihan luas, potensi kemenangan tinggi setiap hari.",
+      "commitments": "KOMITMEN INTI KAMI",
+      "transparencyLine": "Transparansi: Tidak ada manipulasi, tidak ada penipuan.",
+      "efficiencyLine": "Efisiensi: Taruhan cepat, penarikan instan, cashback menarik.",
+      "supportLine": "Dukungan 24/7: Tim CS profesional selalu siap membantu.",
+      "technologyLine": "Teknologi Canggih: Pembaruan rutin memastikan pengalaman yang lancar dan aman.",
+      "joinUs": "BERGABUNG DENGAN KAMI SEKARANG"
+    }
+  },
+  "luckyWheel": {
+    "terms": {
+      "rule1": "Peserta wajib memiliki akun terdaftar di KAYA789.",
+      "rule2": "Setiap member hanya berhak mendapatkan 1 (satu) kali spin per hari.",
+      "rule3": "Member wajib telah sukses deposit minimal 1x hari ini, untuk bisa bermain.",
+      "rule4": "Nominal deposit mulai dari 10.000 sudah bisa mengikuti permainan Lucky Wheel.",
+      "rule5": "Spin gratis tidak dapat diakumulasikan dan akan di-reset setiap pukul 00:00 (waktu sistem).",
+      "winSectionTitle": "SYARAT & KETENTUAN KEMENANGAN",
+      "winRule1": "Semua kemenangan harus memenuhi 1x Turnover (TO) untuk bisa penarikan.",
+      "example1Title": "EXP 1",
+      "example1Line1": "Member A deposit 100.000, tidak klaim bonus lain, dengan kondisi memenangkan LW spin 10.000",
+      "example1Line2": "> total saldo = 100.000 + 10.000 = 110.000",
+      "example1Line3": "> total (TO) turnover = 10.000 saja (hanya bonus yang dikenakan TO)",
+      "example2Title": "EXP 2",
+      "example2Line1": "Member B deposit 100.000, klaim redeposit 20% (10x TO), dengan kondisi memenangkan LW spin 10.000",
+      "example2Line2": "> total saldo = 120.000 + 10.000 = 130.000",
+      "example2Line3": "> total TO turnover = 1.200.000 + 10.000 = 1.210.000 (TO awal + TO lucky spin)",
+      "example2Bullet1": "Pihak KAYA789 berhak menarik kembali saldo bonus apabila menemukan aksi manipulasi/kecurangan dari member.",
+      "example2Bullet2": "Segala keputusan KAYA789 bersifat mutlak serta tidak bisa di ganggu gugat."
+    }
+  }
+}

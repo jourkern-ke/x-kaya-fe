@@ -1,0 +1,313 @@
+@import "tailwindcss";
+
+
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background-dialog: #363635;
+  --gradient-gold: linear-gradient(180deg, #F7F096 0%, #ECD06F 105%);
+  --gradient-gold-second: linear-gradient(180deg, #F2F2F2 0%, #F2F2F2 100%);
+  --color-brown-600: #583E1F;
+  --gold-main: #0095E6;
+  --radius: 0.625rem;
+  --background: #0D0D0D;
+  --foreground: #ffffff;
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: #0D0D0D;
+  --popover-foreground: #ffffff;
+  --primary: #0D0D0D;
+  /* button background */
+  --primary-foreground: #ffffff;
+  /* button text */
+  --secondary: #583E1F;
+  --secondary-foreground: #361e01;
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: #d0b8a4;
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --marquee-speed: 30s;
+  /* Fixed duration for marquee animation */
+}
+
+@theme {
+  --font-orbitron: var(--font-orbitron);
+  --breakpoint-3xl: 120rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --background: #111111;
+  }
+}
+
+@theme {
+  --color-gold-100: #ECD06F;
+  --color-gold-200: #F7F096;
+  --color-black-850: #262626;
+  --color-black-900: #171717;
+  --color-black-950: #040404;
+  --color-red-600: #EA2224;
+  --color-stone-700: #4A4027;
+  --color-stone-800: #2F291A;
+  --color-brown-600: #583E1F;
+  --color-gray-400: #8C8C8C;
+  --color-gray-800: #2F2F2F;
+  --color-yellow-200: #FFF29C;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+.swing-image {
+  width: 20px;
+  height: 20px;
+  transform-origin: 50% 0%;
+  animation: swing 2s ease-in-out infinite;
+  display: block;
+}
+
+@keyframes swing {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(15deg);
+  }
+
+  75% {
+    transform: rotate(-15deg);
+  }
+}
+
+/* Custom gradient hover class */
+.hover-gradient-gold {
+  transition: background 0.2s ease;
+}
+
+.hover-gradient-gold:hover {
+  background: linear-gradient(0deg, rgba(0, 149, 230, 0.5) -75%, rgba(0, 149, 230, 0) 100%) !important;
+  color: var(--gold-main);
+}
+
+.hover-gradient-gold:hover span {
+  color: var(--gold-main);
+}
+
+.hover-gradient-gold:hover img.act,
+.hover-gradient-gold:hover svg {
+  /* filter: brightness(0) saturate(100%) invert(20%) sepia(85%) saturate(2000%) hue-rotate(25deg) brightness(40%) contrast(120%); */
+}
+
+.active-gradient-gold {
+  background: linear-gradient(0deg, rgba(0, 149, 230, 0.5) -75%, rgba(0, 149, 230, 0) 100%) !important;
+  color: var(--gold-main);
+}
+
+.active-gradient-gold span {
+  color: var(--gold-main);
+}
+
+.active-gradient-gold img.act,
+.active-gradient-gold svg {
+  /* filter: brightness(0) saturate(100%) invert(20%) sepia(85%) saturate(2000%) hue-rotate(25deg) brightness(40%) contrast(120%); */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0px);
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.3s linear;
+  visibility: visible;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.group:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  max-height: 500px;
+}
+
+.live-casino-grid {
+  overflow: visible !important;
+  padding: 40px 20px;
+  margin: -40px -20px;
+}
+
+.live-casino-item {
+  overflow: visible !important;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.live-casino-item img {
+  overflow: visible !important;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  .animate-marquee {
+    animation: marquee var(--marquee-speed) linear infinite;
+  }
+  
+  .animate-marquee2 {
+    animation: marquee 60s linear infinite;
+  }
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #fff inset !important;
+  -webkit-text-fill-color: #000 !important;
+  width: 100%;
+}
+
+.promo {
+  line-height: 1.7;
+}
+
+.promo__rules {
+  list-style: none;
+}
+
+.promo__rules {
+  list-style: decimal;
+  margin-left: 25px;
+}
+
+.promo__rules li:before {
+  display: none;
+}
+
+.promo__example {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Hard-hide LiveChat UI while mobile login/register is open */
+html.livechat-force-hide iframe[src*="livechatinc.com"],
+html.livechat-force-hide iframe[src*="direct.lc.chat"],
+html.livechat-force-hide [id*="chat-widget"],
+html.livechat-force-hide [class*="lc-"][class*="widget"] {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+

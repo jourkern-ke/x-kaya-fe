@@ -1,0 +1,28 @@
+name: Dockerized
+
+on:
+  push:
+    branches:
+      - dev
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  dockerize:
+    uses: FF1345/workflows/.github/workflows/docker-build.yaml@main
+    with:
+      image_repository: ff1345/x-dubai-ui
+      dockerfile_path: Dockerfile
+      docker_context: .
+    secrets: inherit
+  deploy:
+    needs: dockerize
+    uses: FF1345/workflows/.github/workflows/cd-common.yaml@main
+    with:
+      image_repository: 336594913496.dkr.ecr.ap-southeast-1.amazonaws.com/ff1345/x-dubai-ui
+      workloads_repository: FF1345/x-dubai-workloads
+      workloads_directory: 'workloads/development/ui'
+      web_url: du.testingsystem.xyz
+    secrets: inherit

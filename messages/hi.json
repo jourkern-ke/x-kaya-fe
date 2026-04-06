@@ -1,0 +1,681 @@
+{
+  "setting": {
+    "maintenance": "रखरखाव"
+  },
+  "loginModal": {
+    "username": "उपयोगकर्ता का नाम",
+    "password": "पासवर्ड",
+    "retypePassword": "पासवर्ड दोबारा दर्ज करें",
+    "email": "ईमेल",
+    "phone": "फोन",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "registerNow": "अभी रजिस्टर करें",
+    "alreadyHaveAccount": "क्या आपके पास पहले से खाता है?",
+    "dontHaveAccount": "क्या आपके पास खाता नहीं है?",
+    "forgetPassword": "पासवर्ड भूल गए?",
+    "loginNow": "अभी लॉगिन करें",
+    "required": "आवश्यक",
+    "invalidEmail": "अमान्य ईमेल",
+    "passwordMin": "पासवर्ड कम से कम 6 वर्ण होना चाहिए",
+    "passwordNotMatch": "पासवर्ड मेल नहीं खाता",
+    "usernameRequired": "उपयोगकर्ता नाम आवश्यक है",
+    "validation": {
+      "invalidUsername": "अमान्य उपयोगकर्ता नाम। 6-29 अक्षर/संख्या का उपयोग करें, कोई स्पेस या प्रतीक नहीं।",
+      "invalidPassword": "पासवर्ड कम से कम 6 वर्ण होना चाहिए, अक्षर/संख्या/प्रतीक शामिल हो सकते हैं, कोई स्पेस नहीं, केस-संवेदनशील।",
+      "confirmPasswordMismatch": "पुष्टि पासवर्ड पासवर्ड से मेल नहीं खाता।",
+      "invalidEmailFormat": "अमान्य ईमेल प्रारूप। कृपया एक वैध पता दर्ज करें (उदा., name@example.com)।",
+      "invalidPhone": "अमान्य फोन नंबर। केवल अंक का उपयोग करें, कोई स्पेस या प्रतीक नहीं।"
+    },
+    "errors": {
+      "loginFailed": "लॉगिन विफल। कृपया अपनी जानकारी जांचें और पुनः प्रयास करें।",
+      "loginFailedModal": "लॉगिन विफल। कृपया अपनी जानकारी जांचें और पुनः प्रयास करें।",
+      "registerFailed": "अमान्य पंजीकरण जानकारी। कृपया अपनी जानकारी जांचें और पुनः प्रयास करें।",
+      "successMessage": "नया बैज प्रकाशित किया गया है"
+    }
+  },
+  "Header": {
+    "home": "शीर्ष गेम",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "withdraw": "निकासी",
+    "deposit": "जमा",
+    "sport": "खेल",
+    "live-casino": "लाइव कैसीनो",
+    "slots": "स्लॉट",
+    "lottery": "लॉटरी",
+    "cock-fight": "मुर्गा लड़ाई",
+    "fishing": "मछली पकड़ना",
+    "quick-game": "क्विक गेम",
+    "promotion": "प्रमोशन"
+  },
+  "bottomTabs": {
+    "home": "होम",
+    "jackpot": "जैकपॉट",
+    "sport": "खेल",
+    "promotions": "प्रमोशन",
+    "account": "खाता"
+  },
+  "common": {
+    "searchGames": "गेम खोजें"
+  },
+  "fishing": {
+    "selectProvider": "प्रदाता चुनें"
+  },
+  "slots": {
+    "selectProvider": "प्रदाता चुनें",
+    "loadMore": "और लोड करें",
+    "playNow": "अभी खेलें"
+  },
+  "confirmPasswordWithdrawModal": {
+    "title": "निकासी की पुष्टि करें",
+    "description": "निकासी की पुष्टि के लिए कृपया अपना पासवर्ड दर्ज करें।",
+    "passwordLabel": "पासवर्ड",
+    "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+    "withdrawButton": "निकासी"
+  },
+  "withdraw": {
+    "errors": {
+      "fetchMethods": "निकासी विधियां प्राप्त करते समय त्रुटि हुई",
+      "missingFields": "निकासी के लिए आवश्यक फ़ील्ड नहीं हैं",
+      "invalidAmount": "निकासी राशि 0 से अधिक होनी चाहिए",
+      "creationFailed": "निकासी अनुरोध बनाते समय त्रुटि हुई",
+      "passwordCheck": "कुछ त्रुटि हुई"
+    },
+    "success": {
+      "requestCreated": "निकासी अनुरोध सफलतापूर्वक बनाया गया"
+    }
+  },
+  "warningWithdrawModal": {
+    "message": "निकासी करने के लिए आपको टर्नओवर राशि",
+    "message_more_info": "यदि आपके टर्नओवर की जांच आवश्यक हो, तो कृपया हमारे CS से संपर्क करें।",
+    "okButton": "ठीक है",
+    "cancelButton": "ऑर्डर रद्द करें",
+    "message2": "पूरी करनी होगी।"
+  },
+  "warningDepositModal": {
+    "message1": "बेटिंग आवश्यकताएं पूरी नहीं होने के कारण आप जमा नहीं कर सकते।",
+    "message2": "यदि आप जमा जारी रखते हैं, तो आपका शेष 0 पर रीसेट हो जाएगा।",
+    "message3": "क्या आप जारी रखना चाहते हैं?",
+    "pendingDepositMessage": "आपके पास 100% बोनस प्रमोशन के साथ एक लंबित जमा है। क्या आप प्रमोशन हटाकर नया लेनदेन बनाना चाहते हैं?",
+    "okButton": "ठीक है",
+    "cancelButton": "ऑर्डर रद्द करें"
+  },
+  "userInfo": {
+    "sidebar": {
+      "deposit": "जमा",
+      "withdraw": "निकासी",
+      "history": "बेटिंग इतिहास",
+      "account": "खाता",
+      "transaction": "लेनदेन इतिहास",
+      "logout": "लॉग आउट",
+      "connect": "आधिकारिक खाता कनेक्ट करें",
+      "provideBankAccount": "अपने लाभों की पूर्ण सुरक्षा सुनिश्चित करने के लिए जमा या निकासी करते समय कृपया अपनी सत्यापित बैंक खाता जानकारी प्रदान करें।"
+    },
+    "personalInfo": {
+      "title": "व्यक्तिगत जानकारी",
+      "pageTitle": "व्यक्तिगत जानकारी",
+      "changePassword": "पासवर्ड बदलें",
+      "withdrawAccount": "निकासी खाता",
+      "bankAccount": "बैंक खाता",
+      "userName": "उपयोगकर्ता नाम",
+      "displayName": "प्रदर्शन नाम",
+      "email": "ईमेल",
+      "phoneNumber": "फोन नंबर",
+      "withdrawalBank": "निकासी बैंक",
+      "withdrawalAccountNumber": "निकासी खाता नंबर",
+      "accountName": "खाता नाम",
+      "confidentialityMessage": "KAYA789 पर आपकी सभी जानकारी सख्ती से गोपनीय रखी जाती है।",
+      "requestToUpdate": "अपडेट का अनुरोध",
+      "whyLinkBankTitle": "मुझे अपना बैंक खाता क्यों लिंक करना होगा?",
+      "whyLinkBankReason1": "आपकी बैंक जानकारी सख्ती से गोपनीय रखी जाती है।",
+      "whyLinkBankReason2": "बैंक खाता जोड़ना आपकी जानकारी को सत्यापित करने और धोखाधड़ी गतिविधियों से बचाने में मदद करता है।",
+      "whyLinkBankReason3": "कृपया सटीक खाता जानकारी प्रदान करें और सावधानीपूर्वक जांचें।"
+    },
+    "changePassword": {
+      "pageTitle": "पासवर्ड बदलें",
+      "loginPassword": "लॉगिन पासवर्ड",
+      "withdrawalPassword": "निकासी पासवर्ड",
+      "currentPassword": "वर्तमान पासवर्ड",
+      "currentPasswordPlacehoder": "वर्तमान पासवर्ड दर्ज करें",
+      "newPassword": "नया पासवर्ड",
+      "newPasswordPlacehoder": "नया पासवर्ड दर्ज करें",
+      "confirmPassword": "नए पासवर्ड की पुष्टि करें",
+      "changePassword": "पासवर्ड अपडेट करें",
+      "changePasswordSuccess": "पासवर्ड सफलतापूर्वक बदला गया!",
+      "changePasswordError": "पासवर्ड बदलने में विफल। कृपया प्रारूप जांचें या हमारी सहायता टीम से संपर्क करें",
+      "changeWithdrawPasswordSuccess": "पासवर्ड सफलतापूर्वक बदला गया!",
+      "changeWithdrawPasswordError": "पासवर्ड बदलने में विफल। कृपया प्रारूप जांचें या हमारी सहायता टीम से संपर्क करें"
+    },
+    "withdrawAccount": {
+      "title": "बैंक",
+      "titleHeader": "निकासी",
+      "selectDestination": "निकासी गंतव्य",
+      "amount": "राशि",
+      "minWithdraw": "न्यूनतम निकासी IDR 50,000",
+      "withdraw": "निकासी",
+      "withdrawalBank": "निकासी बैंक",
+      "withdrawalAccountNumber": "निकासी खाता नंबर",
+      "accountName": "बैंक मालिक का नाम",
+      "confidentialityMessage": "KAYA789 पर आपकी सभी जानकारी सख्ती से गोपनीय रखी जाती है।",
+      "requestToUpdate": "अपडेट का अनुरोध",
+      "whyLinkBankTitle": "मुझे अपना बैंक खाता क्यों लिंक करना होगा?",
+      "whyLinkBankReason1": "आपकी बैंक जानकारी सख्ती से गोपनीय रखी जाती है।",
+      "whyLinkBankReason2": "बैंक खाता जोड़ना आपकी जानकारी को सत्यापित करने और धोखाधड़ी से बचाने में मदद करता है।",
+      "whyLinkBankReason3": "कृपया सटीक खाता जानकारी प्रदान करें और सावधानीपूर्वक जांचें।",
+      "pleaseSelectMethod": "कृपया निकासी विधि चुनें",
+      "quickAmounts": {
+        "50k": "50,000",
+        "75k": "75,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "300k": "300,000",
+        "400k": "400,000",
+        "500k": "500,000"
+      },
+      "validation": {
+        "minimumWithdraw": "निकासी राशि {min} IDR और {max} IDR के बीच होनी चाहिए।",
+        "maximumWithdraw": "निकासी राशि {min} IDR और {max} IDR के बीच होनी चाहिए।",
+        "insufficientBalance": "निकासी राशि उपलब्ध शेष से अधिक है"
+      }
+    },
+    "deposit": {
+      "titleHeader": "जमा",
+      "bank": "बैंक",
+      "qrCode": "QR कोड",
+      "eWallet": "ई-वॉलेट",
+      "bankAndEwallet": "बैंक / ई-वॉलेट",
+      "qrisDeposit": "QRIS जमा",
+      "wallet": "वॉलेट",
+      "selectBankAccount": "बैंक खाता चुनें",
+      "selectYourBankAccount": "अपना बैंक खाता चुनें",
+      "selectDestinationAccount": "गंतव्य खाता चुनें",
+      "destinationAccount": "गंतव्य खाता",
+      "originalAccount": "मूल खाता",
+      "amount": "राशि",
+      "promotion": "प्रमोशन (वैकल्पिक)",
+      "note": "नोट",
+      "getQRCode": "QR कोड प्राप्त करें",
+      "createQRCode": "QR कोड बनाएं",
+      "selectEWallet": "ई-वॉलेट चुनें",
+      "chooseEWallet": "ई-वॉलेट चुनें",
+      "maintenanceTitle": "रखरखाव जारी है",
+      "maintenanceDescription": "आपकी सुरक्षा और बेहतर सेवा के लिए, यह सुविधा वर्तमान में रखरखाव में है। हम इसे जल्द से जल्द बहाल करने का प्रयास कर रहे हैं।",
+      "yourBankAccount": "आपका बैंक खाता",
+      "pleaseSelectMethod": "कृपया जमा विधि चुनें",
+      "minAmountPlaceholder": "न्यूनतम जमा Rp. 10,000",
+      "transferImage": "ट्रांसफर इमेज",
+      "dropImageHereOr": "यहाँ इमेज छोड़ें या",
+      "browseFiles": "फाइल चुनें",
+      "uploadCompleted": "अपलोड पूरा हुआ",
+      "addNote": "नोट जोड़ें (वैकल्पिक)",
+      "notePlaceholder": "अपना नोट दर्ज करें",
+      "deposit": "जमा",
+      "select": "चुनें",
+      "noPromotion": "कोई प्रमोशन उपलब्ध नहीं",
+      "quickAmounts": {
+        "300k": "300,000",
+        "400k": "400,000",
+        "50k": "50,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "500k": "500,000"
+      },
+      "status": {
+        "online": "ऑनलाइन",
+        "offline": "ऑफलाइन",
+        "maintenance": "रखरखाव"
+      },
+      "qrCodeInfo": {
+        "title": "खाता धारक जानकारी",
+        "amount": "राशि",
+        "bank": "बैंक",
+        "eWallet": "ई-वॉलेट",
+        "destinationAccount": "गंतव्य खाता",
+        "accountNumber": "खाता नंबर",
+        "transactionId": "लेनदेन आईडी",
+        "transactionCode": "लेनदेन कोड",
+        "bankName": "बैंक का नाम",
+        "accountName": "खाता नाम",
+        "content": "सामग्री",
+        "copy": "कॉपी",
+        "makeTransaction": "नया लेनदेन करें"
+      },
+      "promotionOptions": {
+        "select": "चुनें",
+        "welcomeBonus": "स्वागत बोनस",
+        "depositBonus": "जमा बोनस"
+      },
+      "eWalletOptions": {
+        "searchPlaceholder": "ई-वॉलेट खोजें..."
+      },
+      "validation": {
+        "minimumDeposit": "जमा राशि {min} IDR और {max} IDR के बीच होनी चाहिए।",
+        "minimumDepositPromotion": "इस प्रमोशन में शामिल होने के लिए न्यूनतम जमा {min} IDR है। इस राशि से कम जमा पुरस्कार के लिए पात्र नहीं हैं।",
+        "minimumDepositQrcode": "जमा राशि {min} IDR और {max} IDR के बीच होनी चाहिए।"
+      }
+    },
+    "bettingHistory": {
+      "title": "बेटिंग इतिहास",
+      "subtitle": "इतिहास केवल पिछले 24 घंटों के लिए प्रदर्शित होता है।",
+      "copySuccess": "बेट ID कॉपी किया गया",
+      "columns": {
+        "time": "समय",
+        "betId": "बेट ID",
+        "game": "गेम",
+        "betAmount": "बेट राशि",
+        "winLose": "जीत/हार",
+        "rewards": "पुरस्कार"
+      },
+      "emptyMessage": "बेटिंग इतिहास खाली है",
+      "emptySubMessage": "आपने अभी तक सिस्टम पर कोई बेट नहीं लगाई है",
+      "betNow": "अभी बेट लगाएं"
+    },
+    "transactionHistory": {
+      "title": "लेनदेन इतिहास",
+      "subtitle": "इतिहास केवल पिछले 24 घंटों के लिए प्रदर्शित होता है।",
+      "filters": {
+        "selectTransactionType": "लेनदेन प्रकार चुनें",
+        "selectStatus": "स्थिति चुनें",
+        "transactionType": "लेनदेन प्रकार",
+        "status": "स्थिति",
+        "all": "सभी"
+      },
+      "columns": {
+        "transactionId": "लेनदेन आईडी",
+        "time": "समय",
+        "amount": "राशि",
+        "transactionType": "लेनदेन प्रकार",
+        "paymentMethod": "भुगतान विधि",
+        "status": "स्थिति"
+      },
+      "status": {
+        "init": "प्रारंभ",
+        "successful": "सफल",
+        "fail": "विफल",
+        "waiting": "लंबित"
+      },
+      "transactionTypes": {
+        "deposit": "जमा",
+        "withdraw": "निकासी",
+        "promo": "प्रमोशन",
+        "cashback": "कैशबैक",
+        "luckyWheel": "लकी व्हील",
+        "minigame": "मिनीगेम"
+      },
+      "paymentMethods": {
+        "banking": "बैंकिंग",
+        "eWallet": "ई-वॉलेट",
+        "bankTransfer": "बैंक ट्रांसफर",
+        "qr": "QR कोड",
+        "wallet": "वॉलेट",
+        "luckyWheel": "लकी व्हील"
+      },
+      "emptyMessage": "लेनदेन इतिहास खाली है",
+      "emptySubMessage": "आपने अभी तक सिस्टम पर कोई लेनदेन नहीं किया है",
+      "depositNow": "अभी जमा करें"
+    }
+  },
+  "Footer": {
+    "description": "DUBAI789 यूरोप का एक अग्रणी और प्रतिष्ठित बुकमेकर है, जो खेल, लाइव कैसीनो, लॉटरी, कीनो और अन्य उच्च-गुणवत्ता वाले सट्टेबाजी उत्पाद प्रदान करता है...",
+    "sections": {
+      "brand": "KAYA789",
+      "information": "जानकारी",
+      "supportLinks": "सहायता और लिंक"
+    },
+    "brand": {
+      "aboutUs": "हमारे बारे में",
+      "privacyPolicy": "गोपनीयता नीति",
+      "terms": "नियम और शर्तें"
+    },
+    "information": {
+      "promotion": "प्रमोशन",
+      "news": "समाचार",
+      "faq": "अक्सर पूछे जाने वाले प्रश्न"
+    },
+    "news": {
+      "news": "समाचार",
+      "bettingTips": "बेटिंग टिप्स",
+      "letteryPrediction": "लॉटरी भविष्यवाणी",
+      "publishedOn": "प्रकाशित",
+      "detail": "विवरण",
+      "category": "श्रेणी",
+      "categories": {
+        "announcement": "घोषणा",
+        "promotion": "प्रमोशन",
+        "update": "अपडेट",
+        "event": "इवेंट"
+      },
+      "articles": {
+        "whatIsCashOut": "कैश आउट क्या है - सच्चाई का खुलासा",
+        "bettingTipsStrategies": "आवश्यक बेटिंग टिप्स और रणनीतियां",
+        "platformUpdates2024": "2024 प्लेटफॉर्म अपडेट और नई सुविधाएं",
+        "upcomingTournaments": "आगामी टूर्नामेंट और इवेंट",
+        "maintenanceAnnouncement": "निर्धारित रखरखाव घोषणा",
+        "newBonusCampaigns": "नए बोनस अभियान उपलब्ध",
+        "systemImprovements": "सिस्टम प्रदर्शन सुधार",
+        "specialCompetitions": "इस महीने की विशेष प्रतियोगिताएं"
+      },
+      "detailPage": {
+        "articleNotFound": "लेख नहीं मिला",
+        "articleNotFoundDescription": "आप जो लेख खोज रहे हैं वह मौजूद नहीं है।",
+        "author": "KAYA789 टीम",
+        "readTime": "मिनट पढ़ें",
+        "whatIsCashOut": {
+          "title": "What is Cash Out - Revealing The Right Time To Use This Feature",
+          "intro": "Cash out is an essential feature when betting on sports. At KAYA789, users can flexibly withdraw their funds early before the match ends. So, when should and shouldn't this method be used? Experts will share detailed insights in this article.",
+          "definition": "What is cash out?",
+          "definitionContent": "This is an important and popular feature in the online sports betting field. Simply put, users can withdraw their funds before the match concludes. Cash out is integrated by many modern bookmakers to help minimize risks or lock in profits when a suitable opportunity arises. Instead of waiting until the match ends to know the result, users can proactively end their bet earlier.",
+          "howItWorks": "How Does Cash Out Work?",
+          "howItWorksContent": "When you place a bet, the bookmaker will offer you a cash out value that changes throughout the event. This value goes up and down based on how likely your bet is to win at any given moment.",
+          "example": "For example, if you bet on a football team to win and they score an early goal, your cash out value will increase. If the opposing team scores, your cash out value will decrease.",
+          "whenToUse": "When Should You Use Cash Out?",
+          "whenToUseContent": "There are several scenarios where using cash out might be beneficial:",
+          "whenToUseList": [
+            "When you want to guarantee a profit",
+            "When you want to minimize potential losses",
+            "When the situation changes during the event",
+            "When you need the money immediately"
+          ],
+          "importantNote": "However, it's important to remember that cash out values are typically lower than the potential full payout, so you should use this feature strategically.",
+          "proTip": "Don't always cash out at the first sign of profit. Sometimes it's worth waiting for the full potential of your bet to be realized. Consider the risk-reward ratio before making your decision.",
+          "additionalInfo": "When placing a bet on any match, the system continuously monitors the developments and updates the corresponding refund amount if cashing out is chosen. This amount will change based on the current odds, the match situation, and the timing. If the investor is in a winning position, the refund amount will be higher, and vice versa.",
+          "types": "At KAYA789, the feature is divided into two forms: full cash out or partial cash out. With full cash out, the entire bet is concluded at the moment of cashing out. Partial cash out allows users to withdraw a portion of their funds while keeping the rest to continue playing."
+        },
+        "bettingTips": {
+          "title": "Essential Betting Tips and Strategies for Beginners",
+          "intro": "Learn the fundamental betting strategies that every beginner should know...",
+          "content": "Full article content here..."
+        }
+      }
+    },
+    "faq": {
+      "title": "अक्सर पूछे जाने वाले प्रश्न",
+      "categories": {
+        "all": "सभी",
+        "registration": "पंजीकरण",
+        "account": "खाता",
+        "deposit": "जमा",
+        "withdrawal": "निकासी"
+      }
+    },
+    "support": {
+      "handle": "@KAYA789",
+      "email": "support@KAYA789.com",
+      "liveChat": "लाइव चैट"
+    },
+    "copyright": "©2025 KAYA 789. सर्वाधिकार सुरक्षित"
+  },
+  "Support": {
+    "title": "सहायता",
+    "informationCenter": "सूचना केंद्र",
+    "quickConnect": "या चैनलों के माध्यम से KORA 161 से जल्दी जुड़ें",
+    "channels": {
+      "liveChat": {
+        "title": "लाइव चैट",
+        "subtitle": "हमसे चैट करें"
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@KAYA789"
+      },
+      "gmail": {
+        "title": "Gmail",
+        "email": "support@KORA.com"
+      },
+      "facebook": {
+        "title": "Facebook"
+      },
+      "youtube": {
+        "title": "YouTube"
+      },
+      "tiktok": {
+        "title": "TikTok"
+      }
+    }
+  },
+  "InformationCenter": {
+    "title": "सहायता केंद्र",
+    "menu": {
+      "aboutUs": "हमारे बारे में",
+      "privacyPolicy": "गोपनीयता नीति",
+      "termsCondition": "नियम और शर्तें",
+      "registrationInstructions": "पंजीकरण निर्देश",
+      "InformationCenter": "सूचना केंद्र"
+    },
+    "quickConnect": "हमसे जुड़ें"
+  },
+  "Transaction": {
+    "title": "लेनदेन"
+  },
+  "Account": {
+    "title": "खाता",
+    "balance": "0.0",
+    "username": "Epkfvhe35",
+    "menu": {
+      "deposit": "जमा",
+      "withdraw": "निकासी",
+      "transactionHistory": "लेनदेन इतिहास",
+      "bettingHistory": "बेटिंग इतिहास",
+      "logout": "लॉगआउट",
+      "changePassword": "पासवर्ड बदलें",
+      "language": "भाषा:",
+      "selectLanguage": "भाषा चुनें",
+      "support": "सहायता केंद्र"
+    },
+    "depositMethods": {
+      "bank": "बैंक",
+      "qrCode": "QR कोड",
+      "eWallet": "ई-वॉलेट",
+      "wallet": "वॉलेट"
+    },
+    "withdrawMethods": {
+      "bank": "बैंक"
+    }
+  },
+  "addbankaccount": {
+    "subtitle": "निकासी सक्षम करने के लिए कृपया बैंक खाता जोड़ें।",
+    "yourbankaccount": "आपका बैंक खाता",
+    "selectBankName": "बैंक का नाम चुनें",
+    "yourname": "आपका नाम",
+    "enteryourname": "अपना खाता नाम दर्ज करें",
+    "youraccountnumber": "आपका खाता नंबर",
+    "enteryouraccountnumber": "बैंक खाता नंबर दर्ज करें",
+    "withdrawalpassword": "निकासी पासवर्ड",
+    "enterwithdrawalpassword": "निकासी पासवर्ड दर्ज करें",
+    "confirmwithdrawalpassword": "निकासी पासवर्ड की पुष्टि करें",
+    "enterconfirmwithdrawalpassword": "निकासी पासवर्ड दोबारा दर्ज करें",
+    "continue": "जारी रखें",
+    "confirmTitle": "कृपया सभी प्रदान की गई जानकारी की सावधानीपूर्वक समीक्षा करें।",
+    "confirmSubtitle": "एक बार पुष्टि होने के बाद, यह कार्रवाई पूर्ववत नहीं की जा सकती और डेटा प्रसंस्करण के लिए सबमिट किया जाएगा।",
+    "bankName": "बैंक का नाम",
+    "bankOwnerName": "बैंक मालिक का नाम",
+    "bankAccountNumber": "बैंक खाता नंबर",
+    "goBack": "वापस जाएं",
+    "confirm": "पुष्टि करें",
+    "validation": {
+      "required": "आवश्यक",
+      "passwordMinLength": "पासवर्ड कम से कम 6 वर्ण होना चाहिए, अक्षर/संख्या/प्रतीक शामिल करें, कोई स्पेस नहीं, केस-संवेदनशील",
+      "confirmPasswordMismatch": "पुष्टि पासवर्ड पासवर्ड से मेल नहीं खाता।",
+      "bankSelectionRequired": "बैंक चयन आवश्यक है"
+    },
+    "addBankAccountSuccess": "बैंक खाता जोड़ा गया",
+    "addBankAccountError": "बैंक खाता जानकारी सहेजने में विफल। कृपया बाद में पुनः प्रयास करें।",
+    "submitting": "सबमिट हो रहा है..."
+  },
+  "aboutUs": {
+    "title": "KAYA789 के बारे में",
+    "header": {
+      "about": "हमारे बारे में",
+      "privacyPolicy": "गोपनीयता नीति",
+      "termsCondition": "नियम और शर्तें",
+      "registrationInstructions": "पंजीकरण निर्देश"
+    },
+    "navigation": {
+      "aboutKAYA789": "KAYA789 के बारे में",
+      "aboutUs": "हमारे बारे में",
+      "privacyPolicy": "गोपनीयता नीति",
+      "termsCondition": "नियम और शर्तें"
+    },
+    "faq": {
+      "registrationGuide": {
+        "title": "नया अकाउंट रजिस्टर करने की गाइड",
+        "content": "<p>अभी अपना Kora161 अकाउंट रजिस्टर करें और यूरोप की अग्रणी ऑनलाइन बेटिंग सेवाओं का आनंद लें।</p><p>यहां खेल सट्टा, कैसीनो, केनो और सैकड़ों नए स्लॉट गेम्स सहित मनोरंजन के कई विकल्प उपलब्ध हैं, साथ ही बड़े प्रमोशन भी।</p><p>हमें भरोसा है कि हम आपको ऐसा शानदार अनुभव देंगे जो अन्य बुकमेकर्स से बेहतर होगा।</p><h3><strong>स्टेप 1: Kora161 होमपेज पर स्क्रीन के ऊपर दाईं ओर मौजूद “REGISTER” पर क्लिक करें।</strong></h3><h3><strong>स्टेप 2: सभी जानकारी भरें।</strong></h3><ul><li><strong>• यूज़रनेम:</strong> कम से कम 6 अक्षर</li><li><strong>• पासवर्ड/पासवर्ड कन्फर्म:</strong> कम से कम 6 अक्षर</li><li><strong>• फ़ोन नंबर:</strong> निकासी के समय सत्यापन के लिए वैध नंबर दर्ज करें</li></ul><p>इसके बाद “REGISTER” बटन पर क्लिक करें। कुछ ही सेकंड में सिस्टम आपके Kora161 अकाउंट को ऑटोमैटिकली रजिस्टर करके लॉगिन कर देगा।</p><p><strong>नोट:</strong> कृपया सुनिश्चित करें कि आप कानूनी आयु के हैं और Kora161 पर सदस्य के रूप में रजिस्टर करते समय जिम्मेदारी लेने में सक्षम हैं।</p>"
+      }
+    },
+    "sections": {
+      "subtitle": "KAYA789 – आधुनिक बेटिंग दुनिया में श्रेणी को परिभाषित करना",
+      "description": "आज के डिजिटल मनोरंजन युग में, KAYA789 सिर्फ एक बेटिंग प्लेटफॉर्म से कहीं अधिक है – यह एक पूर्ण पारिस्थितिकी तंत्र है जहां प्रौद्योगिकी, गति और उपयोगकर्ता अनुभव केंद्र में हैं।",
+      "mission": "हमारा मिशन – ऑनलाइन बेटिंग में क्रांति",
+      "missionDescription": "यह अब सिर्फ भाग्य के बारे में नहीं है – KAYA789 पर हर बेट उन्नत, सुरक्षित और अति-तेज़ प्रणालियों द्वारा समर्थित जीत की यात्रा है।",
+      "vision": "हमारा विज़न – बेटिंग 4.0 युग का नेतृत्व",
+      "visionDescription": "यह अब सिर्फ भाग्य के बारे में नहीं है – KAYA789 पर हर बेट उन्नत, सुरक्षित और अति-तेज़ प्रणालियों द्वारा समर्थित जीत की यात्रा है।",
+      "legality": {
+        "title": "1. वैधता",
+        "content": "वियतनाम में एक स्वस्थ और कानूनी बेटिंग बाजार बनाने के लिए प्रतिबद्ध, KAYA789 ग्राहकों के लिए 100% वैधता, विश्वसनीयता और त्वरित जमा और निकासी सुनिश्चित करता है।"
+      },
+      "fairBetting": {
+        "title": "2. निष्पक्ष बेटिंग",
+        "content": "EGBA द्वारा अधिकृत, KAYA789 वियतनामी बाजार में ऑनलाइन बेटिंग लाइसेंस वाला एकमात्र यूरोपीय बेटिंग हाउस है, जो सुनिश्चित करता है कि सभी जमा और निकासी लेनदेन कानूनी और वित्तीय कानूनों के अनुरूप हैं।"
+      },
+      "quickTransactions": {
+        "title": "3. त्वरित जमा और निकासी",
+        "content": "स्वचालित प्रक्रिया सभी जमा और निकासी लेनदेन को तेजी से संभालती है। जमा 2 मिनट के भीतर पूरा होता है, और निकासी 5 मिनट के भीतर संसाधित होती है।"
+      },
+      "security": {
+        "title": "4. सुरक्षा प्लेटफॉर्म",
+        "content": "EGBA में सूचना के बदलाव में, KAYA789 गारंटी देता है कि उपयोगकर्ता खाते और लेनदेन से संबंधित सभी जानकारी सख्ती से गोपनीय रखी जाती है। इसके अतिरिक्त, KAYA789 गारंटी देता है कि इंटरनेट सेवा प्रदाताओं सहित कोई भी तृतीय पक्ष एन्क्रिप्टेड संदेश को नहीं समझ सकता।"
+      },
+      "professionalStaff": {
+        "title": "5. पेशेवर स्टाफ",
+        "content": "यूरोपीय मानकों द्वारा प्रशिक्षित, KAYA789 की ग्राहक सेवा टीम आपकी पूछताछ में सहायता के लिए 24/7 उपलब्ध है। आप लाइव चैट या Telegram के माध्यम से सहायता से संपर्क कर सकते हैं।"
+      }
+    },
+    "promotion": {
+      "bigBets": "बड़े बेट",
+      "biggerWin": "बड़ी जीत",
+      "title": "प्रमोशन",
+      "maximumReward": "अधिकतम पुरस्कार",
+      "numberOfBetting": "बेटिंग राउंड की संख्या",
+      "rounds": "राउंड",
+      "comingSoon": "जल्द आ रहा है",
+      "dailyBonus": {
+        "title": "दैनिक बोनस",
+        "subtitle": "असीमित",
+        "description": "10% तक",
+        "details": "10% तक असीमित दैनिक बोनस",
+        "validUntil": "तक वैध"
+      },
+      "weeklyDeposit": {
+        "title": "35%",
+        "subtitle": "साप्ताहिक जमा बोनस",
+        "description": "साप्ताहिक",
+        "details": "35% तक असीमित दैनिक बोनस",
+        "validUntil": "तक वैध"
+      },
+      "vipCashback": {
+        "title": "VIP 1.1%",
+        "subtitle": "सुपर कैशबैक",
+        "description": "असीमित",
+        "details": "10% तक असीमित दैनिक बोनस",
+        "validUntil": "तक वैध"
+      },
+      "dailyBonus2": {
+        "title": "दैनिक बोनस",
+        "subtitle": "असीमित",
+        "description": "10% तक",
+        "details": "10% तक असीमित दैनिक बोनस",
+        "validUntil": "तक वैध"
+      }
+    },
+    "privacyPolicy": {
+      "title": "गोपनीयता नीति",
+      "intro": "KAYA789 में, आपकी डेटा गोपनीयता और सुरक्षा हमारी सर्वोच्च प्राथमिकता है। हम एक सुरक्षित और पारदर्शी बेटिंग वातावरण बनाने के लिए प्रतिबद्ध हैं।",
+      "dataSecurity": {
+        "title": "1. डेटा सुरक्षा",
+        "content": "• आपके खाते का विवरण, बेटिंग इतिहास और लेनदेन उन्नत एन्क्रिप्शन से सुरक्षित हैं।\n• उपयोगकर्ताओं को हमारे सुरक्षा दिशानिर्देशों का पालन करना होगा।\n• धोखाधड़ी या सिस्टम दुरुपयोग से खाता निलंबन और बोनस जब्ती होगी।"
+      },
+      "dataUsage": {
+        "title": "2. डेटा उपयोग",
+        "content": "• आपका डेटा सेवा सुधार, लेनदेन तेज करने और समस्याओं को हल करने के लिए उपयोग किया जाता है।\n• सभी डेटा एन्क्रिप्टेड है और केवल आपकी अनुमति से एक्सेस किया जाता है।\n• हमारा स्टाफ सख्त गोपनीयता समझौतों से बंधा है।\n• अपनी खाता जानकारी दूसरों के साथ साझा न करें।"
+      },
+      "disclaimer": {
+        "title": "3. अस्वीकरण",
+        "content": "• हम तृतीय-पक्ष सामग्री के लिए जिम्मेदार नहीं हैं।\n• हमारी सेवाएं उन क्षेत्रों में उपलब्ध नहीं हैं जहां बेटिंग प्रतिबंधित है।\n• उपयोगकर्ता स्थानीय कानूनों का पालन करने और बेटिंग के जोखिमों को स्वीकार करने के लिए जिम्मेदार हैं।\n• प्रदर्शन विसंगतियों के मामले में, आधिकारिक सिस्टम डेटा प्रबल होगा।\n• हम बिना पूर्व सूचना के सेवाओं को संशोधित करने का अधिकार सुरक्षित रखते हैं।"
+      },
+      "byUsing": "KAYA789 का उपयोग करके, आप हमारी नीतियों और शर्तों से सहमत हैं।"
+    },
+    "termsCondition": {
+      "title": "नियम और शर्तें",
+      "intro": "KAYA789 का उपयोग करके, आप पुष्टि करते हैं कि आप अपने क्षेत्राधिकार में किसी भी अवैध उद्देश्य के लिए प्लेटफॉर्म का उपयोग नहीं कर रहे हैं।",
+      "eligibility": {
+        "title": "1. भागीदारी की पात्रता",
+        "content": "KAYA789 का उपयोग करके, आप पुष्टि करते हैं कि आप अपने क्षेत्राधिकार में किसी भी अवैध उद्देश्य के लिए प्लेटफॉर्म का उपयोग नहीं कर रहे हैं।"
+      },
+      "legalCompliance": {
+        "title": "2. कानूनी अनुपालन",
+        "content": "• उपयोगकर्ता 18 वर्ष या उससे अधिक आयु के और कानूनी रूप से सक्षम होने चाहिए।\n• नाबालिगों या संगठनों की ओर से पहुंच सख्ती से प्रतिबंधित है।\n• अवैध, नकारात्मक या भेदभावपूर्ण सामग्री फैलाना अनुमत नहीं है।\n• उपयोगकर्ता अपने स्थानीय कानूनों का पालन करने के लिए पूरी तरह जिम्मेदार हैं।"
+      },
+      "userResponsibility": {
+        "title": "3. उपयोगकर्ता की जिम्मेदारी",
+        "subtitle": "KAYA789 जिम्मेदार, ईमानदार खिलाड़ियों का स्वागत करता है:",
+        "content": "• जुए के जोखिमों को समझें।\n• अवैध स्रोतों से धन या मनी लॉन्ड्रिंग के लिए उपयोग न करें।\n• अपना खाता दूसरों के साथ साझा न करें।\n• सिस्टम को नुकसान, तोड़फोड़ या उपयोगकर्ता डेटा चोरी न करें।\n• हितों के टकराव से बचने के लिए कर्मचारियों, भागीदारों या सहयोगियों को खेलने की अनुमति नहीं है।"
+      },
+      "accountRegistration": {
+        "title": "4. खाता पंजीकरण",
+        "content": "• खाता बनाने का अर्थ है KAYA789 की सभी नियम और शर्तों से सहमत होना।\n• व्यक्तिगत जानकारी पूर्ण, सटीक और सत्य होनी चाहिए।\n• आप अपने खाते की सुरक्षा के लिए जिम्मेदार हैं।\n• उल्लंघन पाए जाने पर किसी भी खाते को अस्वीकार, निलंबित या सत्यापित करने का अधिकार सुरक्षित है।"
+      },
+      "ourCommitment": {
+        "title": "5. हमारी प्रतिबद्धता:",
+        "content": "• उन्नत एन्क्रिप्शन सिस्टम से आपके डेटा की रक्षा करें।\n• निष्पक्ष गेमप्ले, पारदर्शिता और वास्तविक मूल्य प्रमोशन प्रदान करें।\n• किसी भी समय शर्तों को अपडेट करने का अधिकार सुरक्षित है।"
+      },
+      "contentOwnership": {
+        "title": "6. सामग्री स्वामित्व और संशोधन अधिकार",
+        "content": "• KAYA789 पर सभी सामग्री और डेटा कंपनी या लाइसेंस प्राप्त भागीदारों के स्वामित्व में हैं।\n• हम बिना सूचना के किसी भी समय सेवाओं को बदल, सीमित या निलंबित कर सकते हैं।\n• बिना अनुमति के हमारी सामग्री की प्रतिलिपि, वितरण या उपयोग सख्ती से प्रतिबंधित है।"
+      }
+    },
+    "aboutContent": {
+      "title": "KAYA789 – आधुनिक बेटिंग दुनिया में श्रेणी को परिभाषित करना",
+      "description": "आज के डिजिटल मनोरंजन युग में, KAYA789 सिर्फ एक बेटिंग प्लेटफॉर्म से कहीं अधिक है – यह एक पूर्ण पारिस्थितिकी तंत्र है।",
+      "mission": "हमारा मिशन – ऑनलाइन बेटिंग में क्रांति",
+      "missionDescription": "यह अब सिर्फ भाग्य के बारे में नहीं है – KAYA789 पर हर बेट उन्नत, सुरक्षित और अति-तेज़ प्रणालियों द्वारा समर्थित जीत की यात्रा है।",
+      "vision": "हमारा विज़न – बेटिंग 4.0 युग का नेतृत्व",
+      "visionDescription": "हम एशिया का अग्रणी एकीकृत बेटिंग प्लेटफॉर्म बनने का लक्ष्य रखते हैं – जहां मनोरंजन, लेनदेन और गेमिंग एक सहज प्रणाली में एक साथ आते हैं।",
+      "payment": "लचीली भुगतान विधियां – अधिकतम सुरक्षा",
+      "paymentDescription": "हम ई-वॉलेट और बैंक ट्रांसफर का समर्थन करते हैं, सभी नवीनतम एन्क्रिप्शन तकनीक और बहु-स्तरीय प्रमाणीकरण से सुरक्षित हैं।",
+      "products": "विविध उत्पाद – असीमित अनुभव",
+      "sportsLine": "खेल: प्रतिस्पर्धी ऑड्स, 0.5% तक कैशबैक।",
+      "casinoLine": "लाइव कैसीनो: इंटरैक्टिव इंटरफेस, पेशेवर डीलर।",
+      "gamesLine": "कार्ड गेम, स्लॉट, लॉटरी: विस्तृत चयन, दैनिक उच्च जीत क्षमता।",
+      "commitments": "हमारी मुख्य प्रतिबद्धताएं",
+      "transparencyLine": "पारदर्शिता: कोई हेरफेर नहीं, कोई धोखाधड़ी नहीं।",
+      "efficiencyLine": "दक्षता: तेज बेट, तत्काल निकासी, आकर्षक कैशबैक।",
+      "supportLine": "24/7 सहायता: पेशेवर CS टीम हमेशा सहायता के लिए तैयार।",
+      "technologyLine": "उन्नत प्रौद्योगिकी: नियमित अपडेट सुचारू, सुरक्षित अनुभव सुनिश्चित करते हैं।",
+      "joinUs": "अभी शामिल हों"
+    }
+  },
+  "luckyWheel": {
+    "terms": {
+      "rule1": "प्रतिभागी के पास KAYA789 में पंजीकृत खाता होना अनिवार्य है।",
+      "rule2": "प्रत्येक सदस्य को प्रतिदिन केवल 1 (एक) स्पिन का अधिकार है।",
+      "rule3": "खेलने के लिए सदस्य को आज कम-से-कम 1 सफल जमा करना आवश्यक है।",
+      "rule4": "10,000 से शुरू होने वाली जमा राशि Lucky Wheel में भाग ले सकती है।",
+      "rule5": "फ्री स्पिन जमा नहीं किए जा सकते और हर दिन 00:00 (सिस्टम समय) पर रीसेट होंगे।",
+      "winSectionTitle": "जीत की शर्तें व नियम",
+      "winRule1": "निकासी से पहले सभी जीत पर 1x टर्नओवर (TO) पूरा करना अनिवार्य है।",
+      "example1Title": "उदाहरण 1",
+      "example1Line1": "सदस्य A ने 100,000 जमा किया, अन्य बोनस क्लेम नहीं किया, और Lucky Wheel से 10,000 जीता।",
+      "example1Line2": "> कुल बैलेंस = 100,000 + 10,000 = 110,000",
+      "example1Line3": "> कुल टर्नओवर (TO) = केवल 10,000 (केवल बोनस राशि पर TO लागू)",
+      "example2Title": "उदाहरण 2",
+      "example2Line1": "सदस्य B ने 100,000 जमा किया, 20% री-डिपॉजिट बोनस (10x TO) क्लेम किया, और Lucky Wheel से 10,000 जीता।",
+      "example2Line2": "> कुल बैलेंस = 120,000 + 10,000 = 130,000",
+      "example2Line3": "> कुल टर्नओवर (TO) = 1,200,000 + 10,000 = 1,210,000 (शुरुआती TO + Lucky Wheel TO)",
+      "example2Bullet1": "यदि किसी सदस्य द्वारा हेरफेर/धोखाधड़ी पाई जाती है तो KAYA789 बोनस बैलेंस वापस लेने का अधिकार रखता है।",
+      "example2Bullet2": "KAYA789 का हर निर्णय अंतिम होगा और उस पर विवाद नहीं किया जा सकता।"
+    }
+  }
+}

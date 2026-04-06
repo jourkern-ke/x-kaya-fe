@@ -1,0 +1,182 @@
+'use client';
+
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import Image from 'next/image';
+import { menus } from '@/app/utils/menu';
+import Button from '@/app/components/Button';
+import Input from '@/app/components/Input';
+import Footer from '@/app/components/Footer';
+import useSlots from '@/app/slots/logic/useSlots';
+import { cn } from '@/lib/utils';
+import { useTranslations } from 'next-intl';
+import { FaChevronDown } from 'react-icons/fa6';
+import { RiSearchLine } from 'react-icons/ri';
+import { useDebounce } from 'use-debounce';
+import RTPSlotCard from './RTPSlotCard';
+
+export default function RTPSlotsDesktop({
+  games,
+  handleTabClick,
+}: {
+  games: any[];
+  handleTabClick: (tab: any) => void;
+}) {
+  const {
+    games: gamesData,
+    loading,
+    loadMore,
+    pagination,
+    launchGame,
+    searchGames,
+    setProvider,
+    provider,
+  } = useSlots();
+  const t = useTranslations('slots');
+  const tCommon = useTranslations('common');
+  const [open, setOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState('');
+  const [searchStr] = useDebounce(searchTerm, 500);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const slotProviders = useMemo(() => menus[0]?.subMenu?.slice(0, -1) || [], []);
+
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (
+        containerRef.current &&
+        !containerRef.current.contains(event.target as Node)
+      ) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
+
+  useEffect(() => {
+    searchGames(searchStr);
+  }, [searchGames, searchStr]);
+
+  return (
+    <div className="text-black pt-[106px] overflow-x-hidden md:flex hidden flex-col">
+      <div
+        style={{ backgroundImage: "url('/asset/images/bg_game_tab.png')", backgroundSize: 'cover', backgroundPosition: 'center top' }}
+      >
+      <div className="flex-1 w-2/3 mx-auto">
+        <div className="mt-15 mb-6 w-full flex items-center justify-between gap-4">
+          <div className="relative w-[174px]" ref={containerRef}>
+            <button
+              className="flex items-center justify-between gap-2 px-3 h-[44px] w-full rounded-lg border border-[#00A6FF] bg-[#B8E4F4] cursor-pointer hover:border-[#00A6FF] transition-colors"
+              onClick={() => setOpen((v) => !v)}
+            >
+              <span className="flex items-center w-full justify-center">
+                {'icon' in provider && provider.logo ? (
+                  <Image
+                    src={provider.logo}
+                    alt={provider.label || ''}
+                    height={38}
+                    width={32}
+                    className="w-20 h-20 object-contain pointer-events-none"
+                  />
+                ) : (
+                  <span className="text-sm text-white truncate">
+                    {provider.label || provider.key}
+                  </span>
+                )}
+              </span>
+              <FaChevronDown
+                className={cn(
+                  'w-3 h-3 text-[#00A6FF] transition-transform duration-200',
+                  open && 'rotate-180'
+                )}
+              />
+            </button>
+
+            {open && (
+              <div className="absolute left-0 mt-2 w-full rounded-lg bg-[#fff] shadow-xl z-30 overflow-hidden border border-[#EBEBEB] overflow-y-auto no-scrollbar">
+                {slotProviders.map((tab: any) => (
+                  <button
+                    key={tab.key}
+                    className={cn(
+                      'flex cursor-pointer items-center justify-center w-full px-3 py-2.5 transition-colors border-b border-[#EBEBEB]',
+                      provider.key === tab.key ? 'bg-[#B8E4F4]' : 'hover:bg-[#ECF4FC]',
+                      !tab?.providerId && 'grayscale cursor-not-allowed opacity-50'
+                    )}
+                    onClick={() => {
+                      if (!tab?.providerId) return;
+                      setProvider(tab, searchTerm);
+                      handleTabClick(tab);
+                      setOpen(false);
+                    }}
+                  >
+                    {'logo' in tab && tab.logo ? (
+                      <Image
+                        src={tab.logo}
+                        alt={tab.label || ''}
+                        height={38}
+                        width={38}
+                        className="w-20 h-10 object-contain pointer-events-none"
+                      />
+                    ) : (
+                      <span className="text-sm text-white truncate">
+                        {tab.label || tab.key}
+                      </span>
+                    )}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+          <div className="w-full max-w-[410px]">
+            <Input
+              placeholder={tCommon('searchGames')}
+              variant="border"
+              icon={<RiSearchLine className="text-[#8C8C8C] w-4 h-4" />}
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              showIconClose={false}
+              className="!h-[44px] bg-[#fff] border border-[#F2F2F2] !placeholder:text-black"
+            />
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-6 md:grid-cols-4 gap-4 md:mb-10">
+          {(provider.providerId ? gamesData : games).length === 0 && loading
+            ? Array.from({ length: 16 }).map((_, idx) => (
+                <div
+                  key={idx}
+                  className="w-full rounded-lg bg-[#F2F2F2] flex flex-col p-[10px] pb-2 gap-2 animate-pulse"
+                >
+                  <div className="w-full aspect-square rounded-lg bg-[#F2F2F2]" />
+                  <div className="h-4 w-3/4 rounded bg-[#2a2a2a]" />
+                </div>
+              ))
+            : (provider.providerId ? gamesData : games).map((game, idx) => (
+                <RTPSlotCard
+                  key={idx}
+                  item={game}
+                  onClick={launchGame}
+                  priority={idx < 12}
+                />
+              ))}
+        </div>
+
+        {pagination.totalPages > pagination.page && !loading && (
+          <div className="flex justify-center mb-10">
+            <Button
+              onClick={() => loadMore()}
+              variant="solid-blue"
+              className="px-4 text-white font-medium !hover:shadow-none"
+            >
+              {t('loadMore')}
+            </Button>
+          </div>
+        )}
+      </div>
+      </div>
+      <Footer />
+    </div>
+  );
+}
+

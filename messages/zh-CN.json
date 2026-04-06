@@ -1,0 +1,681 @@
+{
+  "setting": {
+    "maintenance": "维护中"
+  },
+  "loginModal": {
+    "username": "用户名",
+    "password": "密码",
+    "retypePassword": "重新输入密码",
+    "email": "电子邮件",
+    "phone": "电话",
+    "login": "登录",
+    "register": "注册",
+    "registerNow": "立即注册",
+    "alreadyHaveAccount": "已有账号？",
+    "dontHaveAccount": "没有账号？",
+    "forgetPassword": "忘记密码？",
+    "loginNow": "立即登录",
+    "required": "必填",
+    "invalidEmail": "无效电子邮件",
+    "passwordMin": "密码至少需要6个字符",
+    "passwordNotMatch": "密码不匹配",
+    "usernameRequired": "用户名是必填项",
+    "validation": {
+      "invalidUsername": "用户名无效。使用6–29个字母/数字，不含空格或符号。",
+      "invalidPassword": "密码至少需要6个字符，可包含字母/数字/符号，不含空格，区分大小写。",
+      "confirmPasswordMismatch": "确认密码与密码不匹配。",
+      "invalidEmailFormat": "电子邮件格式无效。请输入有效地址（例如：name@example.com）。",
+      "invalidPhone": "电话号码无效。仅使用数字，不含空格或符号。"
+    },
+    "errors": {
+      "loginFailed": "登录失败。请检查您的信息并重试。",
+      "loginFailedModal": "登录失败。请检查您的信息并重试。",
+      "registerFailed": "注册信息无效。请检查您的信息并重试。",
+      "successMessage": "新徽章已发布"
+    }
+  },
+  "Header": {
+    "home": "热门游戏",
+    "login": "登录",
+    "register": "注册",
+    "withdraw": "提款",
+    "deposit": "存款",
+    "sport": "体育",
+    "live-casino": "真人娱乐场",
+    "slots": "老虎机",
+    "lottery": "彩票",
+    "cock-fight": "斗鸡",
+    "fishing": "捕鱼",
+    "quick-game": "快速游戏",
+    "promotion": "促销"
+  },
+  "bottomTabs": {
+    "home": "首页",
+    "jackpot": "累积奖金",
+    "sport": "体育",
+    "promotions": "促销",
+    "account": "账户"
+  },
+  "common": {
+    "searchGames": "搜索游戏"
+  },
+  "fishing": {
+    "selectProvider": "选择提供商"
+  },
+  "slots": {
+    "selectProvider": "选择提供商",
+    "loadMore": "加载更多",
+    "playNow": "立即游玩"
+  },
+  "confirmPasswordWithdrawModal": {
+    "title": "确认提款",
+    "description": "请输入密码以确认提款。",
+    "passwordLabel": "密码",
+    "passwordPlaceholder": "输入密码",
+    "withdrawButton": "提款"
+  },
+  "withdraw": {
+    "errors": {
+      "fetchMethods": "获取提款方式时出错",
+      "missingFields": "提款没有必填字段",
+      "invalidAmount": "提款金额必须大于0",
+      "creationFailed": "创建提款请求时出错",
+      "passwordCheck": "发生错误"
+    },
+    "success": {
+      "requestCreated": "提款请求创建成功"
+    }
+  },
+  "warningWithdrawModal": {
+    "message": "您必须完成投注流水金额",
+    "message_more_info": "如需核对您的流水（Turnover），请联系我们的客服。",
+    "okButton": "确认",
+    "cancelButton": "取消订单",
+    "message2": "才可进行提款。"
+  },
+  "warningDepositModal": {
+    "message1": "您无法存款，因为未满足投注要求。",
+    "message2": "如果您继续存款，您的余额将重置为0。",
+    "message3": "您确定要继续吗？",
+    "pendingDepositMessage": "您有一笔待处理的100%奖金促销存款。您确定要删除促销并创建新交易吗？",
+    "okButton": "确认",
+    "cancelButton": "取消订单"
+  },
+  "userInfo": {
+    "sidebar": {
+      "deposit": "存款",
+      "withdraw": "提款",
+      "history": "投注记录",
+      "account": "账户",
+      "transaction": "交易记录",
+      "logout": "退出登录",
+      "connect": "连接官方账户",
+      "provideBankAccount": "存款或提款时请提供您已验证的银行账户信息，以确保您的权益得到充分保护。"
+    },
+    "personalInfo": {
+      "title": "个人信息",
+      "pageTitle": "个人信息",
+      "changePassword": "修改密码",
+      "withdrawAccount": "提款账户",
+      "bankAccount": "银行账户",
+      "userName": "用户名",
+      "displayName": "显示名称",
+      "email": "电子邮件",
+      "phoneNumber": "电话号码",
+      "withdrawalBank": "提款银行",
+      "withdrawalAccountNumber": "提款账号",
+      "accountName": "账户名称",
+      "confidentialityMessage": "您在KAYA789的所有信息均严格保密。",
+      "requestToUpdate": "请求更新",
+      "whyLinkBankTitle": "为什么我需要关联银行账户？",
+      "whyLinkBankReason1": "您的银行信息严格保密。",
+      "whyLinkBankReason2": "添加银行账户用于验证您的信息并保护您免受欺诈活动侵害。",
+      "whyLinkBankReason3": "请提供准确的账户信息并仔细核实。"
+    },
+    "changePassword": {
+      "pageTitle": "修改密码",
+      "loginPassword": "登录密码",
+      "withdrawalPassword": "提款密码",
+      "currentPassword": "当前密码",
+      "currentPasswordPlacehoder": "输入当前密码",
+      "newPassword": "新密码",
+      "newPasswordPlacehoder": "输入新密码",
+      "confirmPassword": "确认新密码",
+      "changePassword": "更新密码",
+      "changePasswordSuccess": "密码修改成功！",
+      "changePasswordError": "密码修改失败。请检查格式或联系我们的支持团队",
+      "changeWithdrawPasswordSuccess": "密码修改成功！",
+      "changeWithdrawPasswordError": "密码修改失败。请检查格式或联系我们的支持团队"
+    },
+    "withdrawAccount": {
+      "title": "银行",
+      "titleHeader": "提款",
+      "selectDestination": "提款目的地",
+      "amount": "金额",
+      "minWithdraw": "最低提款 IDR 50,000",
+      "withdraw": "提款",
+      "withdrawalBank": "提款银行",
+      "withdrawalAccountNumber": "提款账号",
+      "accountName": "银行账户持有人姓名",
+      "confidentialityMessage": "您在KAYA789的所有信息均严格保密。",
+      "requestToUpdate": "请求更新",
+      "whyLinkBankTitle": "为什么我需要关联银行账户？",
+      "whyLinkBankReason1": "您的银行信息严格保密。",
+      "whyLinkBankReason2": "添加银行账户用于验证您的信息并保护您免受欺诈活动侵害。",
+      "whyLinkBankReason3": "请提供准确的账户信息并仔细核实。",
+      "pleaseSelectMethod": "请选择提款方式",
+      "quickAmounts": {
+        "50k": "50,000",
+        "75k": "75,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "300k": "300,000",
+        "400k": "400,000",
+        "500k": "500,000"
+      },
+      "validation": {
+        "minimumWithdraw": "提款金额必须在 {min} IDR 到 {max} IDR 之间。",
+        "maximumWithdraw": "提款金额必须在 {min} IDR 到 {max} IDR 之间。",
+        "insufficientBalance": "提款金额超过可用余额"
+      }
+    },
+    "deposit": {
+      "titleHeader": "存款",
+      "bank": "银行",
+      "qrCode": "二维码",
+      "eWallet": "电子钱包",
+      "bankAndEwallet": "银行 / 电子钱包",
+      "qrisDeposit": "QRIS 存款",
+      "wallet": "钱包",
+      "selectBankAccount": "选择银行账户",
+      "selectYourBankAccount": "选择您的银行账户",
+      "selectDestinationAccount": "选择目标账户",
+      "destinationAccount": "目标账户",
+      "originalAccount": "原始账户",
+      "amount": "金额",
+      "promotion": "促销（可选）",
+      "note": "备注",
+      "getQRCode": "获取二维码",
+      "createQRCode": "创建二维码",
+      "selectEWallet": "选择电子钱包",
+      "chooseEWallet": "选择电子钱包",
+      "maintenanceTitle": "维护中",
+      "maintenanceDescription": "为了您的安全和更好的服务，此功能目前正在维护中。我们正在尽快恢复。",
+      "yourBankAccount": "您的银行账户",
+      "pleaseSelectMethod": "请选择存款方式",
+      "minAmountPlaceholder": "最低存款 Rp. 10,000",
+      "transferImage": "转账截图",
+      "dropImageHereOr": "将图片拖放到此处或",
+      "browseFiles": "浏览文件",
+      "uploadCompleted": "上传完成",
+      "addNote": "添加备注（可选）",
+      "notePlaceholder": "输入备注",
+      "deposit": "存款",
+      "select": "选择",
+      "noPromotion": "暂无可用促销",
+      "quickAmounts": {
+        "300k": "300,000",
+        "400k": "400,000",
+        "50k": "50,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "500k": "500,000"
+      },
+      "status": {
+        "online": "在线",
+        "offline": "离线",
+        "maintenance": "维护中"
+      },
+      "qrCodeInfo": {
+        "title": "账户持有人信息",
+        "amount": "金额",
+        "bank": "银行",
+        "eWallet": "电子钱包",
+        "destinationAccount": "目标账户",
+        "accountNumber": "账号",
+        "transactionId": "交易ID",
+        "transactionCode": "交易代码",
+        "bankName": "银行名称",
+        "accountName": "账户名称",
+        "content": "内容",
+        "copy": "复制",
+        "makeTransaction": "创建新交易"
+      },
+      "promotionOptions": {
+        "select": "选择",
+        "welcomeBonus": "欢迎奖金",
+        "depositBonus": "存款奖金"
+      },
+      "eWalletOptions": {
+        "searchPlaceholder": "搜索电子钱包..."
+      },
+      "validation": {
+        "minimumDeposit": "存款金额必须在 {min} IDR 到 {max} IDR 之间。",
+        "minimumDepositPromotion": "参与此促销的最低存款为 {min} IDR。低于此金额的存款不符合奖励资格。",
+        "minimumDepositQrcode": "存款金额必须在 {min} IDR 到 {max} IDR 之间。"
+      }
+    },
+    "bettingHistory": {
+      "title": "投注记录",
+      "subtitle": "记录仅显示过去24小时内的数据。",
+      "copySuccess": "投注ID已复制",
+      "columns": {
+        "time": "时间",
+        "betId": "投注ID",
+        "game": "游戏",
+        "betAmount": "投注金额",
+        "winLose": "胜/负",
+        "rewards": "奖励"
+      },
+      "emptyMessage": "投注记录为空",
+      "emptySubMessage": "您尚未在系统上下注",
+      "betNow": "立即投注"
+    },
+    "transactionHistory": {
+      "title": "交易记录",
+      "subtitle": "记录仅显示过去24小时内的数据。",
+      "filters": {
+        "selectTransactionType": "选择交易类型",
+        "selectStatus": "选择状态",
+        "transactionType": "交易类型",
+        "status": "状态",
+        "all": "全部"
+      },
+      "columns": {
+        "transactionId": "交易ID",
+        "time": "时间",
+        "amount": "金额",
+        "transactionType": "交易类型",
+        "paymentMethod": "支付方式",
+        "status": "状态"
+      },
+      "status": {
+        "init": "初始化",
+        "successful": "成功",
+        "fail": "失败",
+        "waiting": "待处理"
+      },
+      "transactionTypes": {
+        "deposit": "存款",
+        "withdraw": "提款",
+        "promo": "促销",
+        "cashback": "返现",
+        "luckyWheel": "幸运转盘",
+        "minigame": "小游戏"
+      },
+      "paymentMethods": {
+        "banking": "银行",
+        "eWallet": "电子钱包",
+        "bankTransfer": "银行转账",
+        "qr": "二维码",
+        "wallet": "钱包",
+        "luckyWheel": "幸运转盘"
+      },
+      "emptyMessage": "交易记录为空",
+      "emptySubMessage": "您尚未在系统上进行任何交易",
+      "depositNow": "立即存款"
+    }
+  },
+  "Footer": {
+    "description": "DUBAI789 是欧洲领先且信誉卓著的博彩公司，提供优质的博彩产品，如体育、真人赌场、彩票、基诺等...",
+    "sections": {
+      "brand": "KAYA789",
+      "information": "信息",
+      "supportLinks": "支持与链接"
+    },
+    "brand": {
+      "aboutUs": "关于我们",
+      "privacyPolicy": "隐私政策",
+      "terms": "条款与条件"
+    },
+    "information": {
+      "promotion": "促销",
+      "news": "新闻",
+      "faq": "常见问题"
+    },
+    "news": {
+      "news": "新闻",
+      "bettingTips": "投注技巧",
+      "letteryPrediction": "彩票预测",
+      "publishedOn": "发布于",
+      "detail": "详情",
+      "category": "分类",
+      "categories": {
+        "announcement": "公告",
+        "promotion": "促销",
+        "update": "更新",
+        "event": "活动"
+      },
+      "articles": {
+        "whatIsCashOut": "什么是提前结算 - 揭示背后的真相",
+        "bettingTipsStrategies": "必备投注技巧与策略",
+        "platformUpdates2024": "2024年平台更新和新功能",
+        "upcomingTournaments": "即将举行的锦标赛和活动",
+        "maintenanceAnnouncement": "计划维护公告",
+        "newBonusCampaigns": "新奖金活动已上线",
+        "systemImprovements": "系统性能改进",
+        "specialCompetitions": "本月特别比赛"
+      },
+      "detailPage": {
+        "articleNotFound": "文章未找到",
+        "articleNotFoundDescription": "您正在寻找的文章不存在。",
+        "author": "KAYA789团队",
+        "readTime": "分钟阅读",
+        "whatIsCashOut": {
+          "title": "什么是提前结算 - 揭示使用此功能的最佳时机",
+          "intro": "提前结算是体育投注中的重要功能。在KAYA789，用户可以在比赛结束前灵活提前提取资金。那么，何时应该或不应该使用此方法？专家将在本文中分享详细见解。",
+          "definition": "什么是提前结算？",
+          "definitionContent": "这是在线体育投注领域中一个重要且流行的功能。简而言之，用户可以在比赛结束前提取资金。提前结算被许多现代博彩公司整合，以帮助在合适时机降低风险或锁定利润。用户无需等到比赛结束才知道结果，可以主动提前结束投注。",
+          "howItWorks": "提前结算如何运作？",
+          "howItWorksContent": "当您下注时，博彩公司会为您提供一个在整个赛事过程中变化的提前结算价值。这个价值根据您的投注在任何时刻获胜的可能性而上下波动。",
+          "example": "例如，如果您投注一支足球队获胜，而他们在早期进球，您的提前结算价值将增加。如果对方球队进球，您的提前结算价值将减少。",
+          "whenToUse": "何时应该使用提前结算？",
+          "whenToUseContent": "在几种情况下使用提前结算可能是有益的：",
+          "whenToUseList": [
+            "当您想保证盈利时",
+            "当您想减少潜在损失时",
+            "当赛事期间情况发生变化时",
+            "当您立即需要资金时"
+          ],
+          "importantNote": "但是，重要的是要记住提前结算价值通常低于潜在的全额赔付，因此您应该策略性地使用此功能。",
+          "proTip": "不要总是在看到盈利迹象时就提前结算。有时候等待投注的全部潜力实现是值得的。在做决定之前考虑风险回报比。",
+          "additionalInfo": "在任何比赛中下注时，系统会持续监控发展情况，并在选择提前结算时更新相应的退款金额。这个金额会根据当前赔率、比赛情况和时机而变化。如果投注者处于获胜位置，退款金额会更高，反之亦然。",
+          "types": "在KAYA789，该功能分为两种形式：全额提前结算或部分提前结算。全额提前结算时，整个投注在提前结算时结束。部分提前结算允许用户提取部分资金，同时保留其余资金继续游玩。"
+        },
+        "bettingTips": {
+          "title": "初学者必备投注技巧与策略",
+          "intro": "学习每个初学者都应该知道的基本投注策略...",
+          "content": "完整文章内容在此..."
+        }
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "categories": {
+        "all": "全部",
+        "registration": "注册",
+        "account": "账户",
+        "deposit": "存款",
+        "withdrawal": "提款"
+      }
+    },
+    "support": {
+      "handle": "@KAYA789",
+      "email": "support@KAYA789.com",
+      "liveChat": "在线客服"
+    },
+    "copyright": "©2025 KAYA 789. 版权所有"
+  },
+  "Support": {
+    "title": "支持",
+    "informationCenter": "信息中心",
+    "quickConnect": "或通过以下渠道快速连接KORA 161",
+    "channels": {
+      "liveChat": {
+        "title": "在线客服",
+        "subtitle": "与我们聊天"
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@KAYA789"
+      },
+      "gmail": {
+        "title": "Gmail",
+        "email": "support@KORA.com"
+      },
+      "facebook": {
+        "title": "Facebook"
+      },
+      "youtube": {
+        "title": "YouTube"
+      },
+      "tiktok": {
+        "title": "TikTok"
+      }
+    }
+  },
+  "InformationCenter": {
+    "title": "帮助中心",
+    "menu": {
+      "aboutUs": "关于我们",
+      "privacyPolicy": "隐私政策",
+      "termsCondition": "条款与条件",
+      "registrationInstructions": "注册说明",
+      "InformationCenter": "信息中心"
+    },
+    "quickConnect": "与我们联系"
+  },
+  "Transaction": {
+    "title": "交易"
+  },
+  "Account": {
+    "title": "账户",
+    "balance": "0.0",
+    "username": "Epkfvhe35",
+    "menu": {
+      "deposit": "存款",
+      "withdraw": "提款",
+      "transactionHistory": "交易记录",
+      "bettingHistory": "投注记录",
+      "logout": "退出",
+      "changePassword": "修改密码",
+      "language": "语言：",
+      "selectLanguage": "选择语言",
+      "support": "帮助中心"
+    },
+    "depositMethods": {
+      "bank": "银行",
+      "qrCode": "二维码",
+      "eWallet": "电子钱包",
+      "wallet": "钱包"
+    },
+    "withdrawMethods": {
+      "bank": "银行"
+    }
+  },
+  "addbankaccount": {
+    "subtitle": "请添加银行账户以启用提款功能。",
+    "yourbankaccount": "您的银行账户",
+    "selectBankName": "选择银行名称",
+    "yourname": "您的姓名",
+    "enteryourname": "输入账户姓名",
+    "youraccountnumber": "您的账号",
+    "enteryouraccountnumber": "输入银行账号",
+    "withdrawalpassword": "提款密码",
+    "enterwithdrawalpassword": "输入提款密码",
+    "confirmwithdrawalpassword": "确认提款密码",
+    "enterconfirmwithdrawalpassword": "再次输入提款密码",
+    "continue": "继续",
+    "confirmTitle": "请仔细检查所有提供的信息。",
+    "confirmSubtitle": "一旦确认，此操作无法撤销，数据将提交处理。",
+    "bankName": "银行名称",
+    "bankOwnerName": "银行账户持有人",
+    "bankAccountNumber": "银行账号",
+    "goBack": "返回",
+    "confirm": "确认",
+    "validation": {
+      "required": "必填",
+      "passwordMinLength": "密码至少需要6个字符，包含字母/数字/符号，不含空格，区分大小写，避免常见密码",
+      "confirmPasswordMismatch": "确认密码与密码不匹配。",
+      "bankSelectionRequired": "必须选择银行"
+    },
+    "addBankAccountSuccess": "银行账户已添加",
+    "addBankAccountError": "保存银行账户信息失败。请稍后重试。",
+    "submitting": "提交中..."
+  },
+  "aboutUs": {
+    "title": "关于KAYA789",
+    "header": {
+      "about": "关于我们",
+      "privacyPolicy": "隐私政策",
+      "termsCondition": "条款与条件",
+      "registrationInstructions": "注册说明"
+    },
+    "navigation": {
+      "aboutKAYA789": "关于KAYA789",
+      "aboutUs": "关于我们",
+      "privacyPolicy": "隐私政策",
+      "termsCondition": "条款与条件"
+    },
+    "faq": {
+      "registrationGuide": {
+        "title": "新账户注册指南",
+        "content": "<p>立即注册您的 Kora161 账户，畅享欧洲领先的在线投注服务。</p><p>我们提供丰富的娱乐选择，从体育投注到真人赌场、基诺，以及数百款全新老虎机游戏，并配有超值促销活动。</p><p>我们有信心为您带来其他博彩公司无法比拟的卓越体验。</p><h3><strong>步骤 1：在 Kora161 首页，点击屏幕右上角的“注册”按钮。</strong></h3><h3><strong>步骤 2：填写所有信息。</strong></h3><ul><li><strong>• 用户名：</strong>最少 6 个字符。</li><li><strong>• 密码/确认密码：</strong>最少 6 个字符。</li><li><strong>• 手机号码：</strong>请输入有效手机号，用于提现时验证。</li></ul><p>点击“注册”按钮后，系统将在几秒内自动完成注册并将您登录到 Kora161 账户。</p><p><strong>注意：</strong>请确保您已达到法定年龄，并能对在 Kora161 注册会员的行为负责。</p>"
+      }
+    },
+    "sections": {
+      "subtitle": "KAYA789 – 引领现代博彩世界的卓越品质",
+      "description": "在当今数字娱乐时代，KAYA789不仅仅是一个博彩平台——它是一个完整的生态系统，技术、速度和用户体验处于核心地位。我们为真正的玩家创造公平、透明和优化的空间。",
+      "mission": "我们的使命 – 革新在线博彩",
+      "missionDescription": "不再只是关于运气——在KAYA789的每一次投注都是通往胜利的旅程，由先进、安全和极速系统支撑。",
+      "vision": "我们的愿景 – 引领博彩4.0时代",
+      "visionDescription": "不再只是关于运气——在KAYA789的每一次投注都是通往胜利的旅程，由先进、安全和极速系统支撑。",
+      "legality": {
+        "title": "1. 合法性",
+        "content": "致力于建立健康合法的博彩市场，KAYA789确保100%合法性、可靠性，以及为客户提供快速的存款和提款服务。"
+      },
+      "fairBetting": {
+        "title": "2. 公平投注",
+        "content": "经EGBA授权，KAYA789是唯一获得在线博彩许可证的欧洲博彩公司，确保所有存款和提款交易合法并符合金融法律。"
+      },
+      "quickTransactions": {
+        "title": "3. 快速存款和提款",
+        "content": "自动化流程快速处理所有存款和提款交易。存款在2分钟内完成，提款在5分钟内处理。"
+      },
+      "security": {
+        "title": "4. 安全平台",
+        "content": "在EGBA的信息转型中，KAYA789保证所有用户账户和交易相关信息严格保密。此外，KAYA789保证任何第三方，包括互联网服务提供商，都无法理解加密信息。"
+      },
+      "professionalStaff": {
+        "title": "5. 专业员工",
+        "content": "经欧洲标准培训，KAYA789的客户服务团队全天候24/7为您的咨询提供帮助。更重要的是，KAYA789提供客户服务代表的支持指导。此外，您可以通过在线聊天或Telegram联系支持。"
+      }
+    },
+    "promotion": {
+      "bigBets": "大额投注",
+      "biggerWin": "更大奖励",
+      "title": "促销活动",
+      "maximumReward": "最高奖励",
+      "numberOfBetting": "投注轮次",
+      "rounds": "轮",
+      "comingSoon": "即将推出",
+      "dailyBonus": {
+        "title": "每日奖励",
+        "subtitle": "无限制",
+        "description": "高达10%",
+        "details": "无限每日奖励高达10%",
+        "validUntil": "有效期至"
+      },
+      "weeklyDeposit": {
+        "title": "35%",
+        "subtitle": "每周存款奖励",
+        "description": "每周",
+        "details": "无限每日奖励高达35%",
+        "validUntil": "有效期至"
+      },
+      "vipCashback": {
+        "title": "VIP 1.1%",
+        "subtitle": "超级返现",
+        "description": "无限制",
+        "details": "无限每日奖励高达10%",
+        "validUntil": "有效期至"
+      },
+      "dailyBonus2": {
+        "title": "每日奖励",
+        "subtitle": "无限制",
+        "description": "高达10%",
+        "details": "无限每日奖励高达10%",
+        "validUntil": "有效期至"
+      }
+    },
+    "privacyPolicy": {
+      "title": "隐私政策",
+      "intro": "在KAYA789，您的数据隐私和安全是我们的首要任务。我们致力于创造一个安全透明的博彩环境。",
+      "dataSecurity": {
+        "title": "1. 数据安全",
+        "content": "• 您的账户详细信息、投注记录和交易均受高级加密保护。\n• 用户必须遵守我们的安全准则。\n• 欺诈或系统滥用将导致账户暂停和奖金没收。"
+      },
+      "dataUsage": {
+        "title": "2. 数据使用",
+        "content": "• 您的数据用于改善服务、加快交易速度和解决问题。\n• 所有数据均已加密，仅在您许可的情况下访问。\n• 我们的员工受严格保密协议约束。\n• 切勿与他人分享您的账户信息。"
+      },
+      "disclaimer": {
+        "title": "3. 免责声明",
+        "content": "• 我们不对第三方内容负责。\n• 我们的服务不适用于禁止博彩的司法管辖区。\n• 用户负责遵守当地法律并接受博彩风险。\n• 如有显示差异，以官方系统数据为准。\n• 我们保留不事先通知即修改服务的权利。"
+      },
+      "byUsing": "使用KAYA789即表示您同意我们的政策和条款。"
+    },
+    "termsCondition": {
+      "title": "条款与条件",
+      "intro": "使用KAYA789即表示您确认您没有将该平台用于您所在司法管辖区的任何非法目的。在创建账户之前，请了解当地法律。",
+      "eligibility": {
+        "title": "1. 参与资格",
+        "content": "使用KAYA789即表示您确认您没有将该平台用于您所在司法管辖区的任何非法目的。在创建账户之前，请了解当地法律。"
+      },
+      "legalCompliance": {
+        "title": "2. 法律合规",
+        "content": "• 用户必须年满18周岁且具有法律行为能力。\n• 严禁未成年人访问或代表组织访问。\n• 不允许传播非法、负面或歧视性内容。\n• 用户完全负责遵守当地法律。"
+      },
+      "userResponsibility": {
+        "title": "3. 用户责任",
+        "subtitle": "KAYA789欢迎负责任、诚实的玩家：",
+        "content": "• 了解赌博风险。\n• 不得使用非法来源的资金或用于洗钱。\n• 不得与他人共享账户。\n• 不得损坏系统、破坏或窃取用户数据。\n• 员工、合作伙伴或附属机构不得参与游戏，以避免利益冲突。"
+      },
+      "accountRegistration": {
+        "title": "4. 账户注册",
+        "content": "• 创建账户即表示同意所有KAYA789条款与条件。\n• 个人信息必须完整、准确、真实。\n• 您负责账户安全——切勿共享凭据，即使与我们的员工也不例外。\n• 如发现违规行为，我们保留拒绝、暂停或验证任何账户的权利。\n• 可能需要身份验证以确保法律资格。"
+      },
+      "ourCommitment": {
+        "title": "5. 我们的承诺：",
+        "content": "• 使用高级加密系统保护您的数据。\n• 提供公平的游戏体验、透明度和真实价值的促销活动。\n• 保留随时更新条款的权利——更新将发布在我们的主页上。"
+      },
+      "contentOwnership": {
+        "title": "6. 内容所有权与修改权",
+        "content": "• KAYA789上的所有内容和数据均归公司或授权合作伙伴所有。\n• 我们可随时更改、限制或暂停服务，不另行通知。\n• 未经许可，严禁复制、分发或使用我们的内容。\n• 由于法律限制，某些服务可能在特定地区受到限制。\n• 用户负责随时了解我们的条款与条件。"
+      }
+    },
+    "aboutContent": {
+      "title": "KAYA789 – 引领现代博彩世界的卓越品质",
+      "description": "在当今数字娱乐时代，KAYA789不仅仅是一个博彩平台——它是一个完整的生态系统，技术、速度和用户体验处于核心地位。我们为真正的玩家创造公平、透明和优化的空间。",
+      "mission": "我们的使命 – 革新在线博彩",
+      "missionDescription": "不再只是关于运气——在KAYA789的每一次投注都是通往胜利的旅程，由先进、安全和极速系统支撑。",
+      "vision": "我们的愿景 – 引领博彩4.0时代",
+      "visionDescription": "我们的目标是成为亚洲领先的综合博彩平台——娱乐、交易和游戏在一个无缝系统中融合。",
+      "payment": "灵活的支付方式 – 最高安全性",
+      "paymentDescription": "我们支持电子钱包和银行转账，均受最新加密技术和多层身份验证保护——确保每笔交易快速、安全、透明。",
+      "products": "多样化产品 – 无限体验",
+      "sportsLine": "体育：有竞争力的赔率，高达0.5%返现。",
+      "casinoLine": "真人娱乐场：互动界面，专业荷官。",
+      "gamesLine": "纸牌游戏、老虎机、彩票：品种繁多，每日高额中奖潜力。",
+      "commitments": "我们的核心承诺",
+      "transparencyLine": "透明度：无操纵，无欺诈。",
+      "efficiencyLine": "效率：快速投注，即时提款，诱人返现。",
+      "supportLine": "24/7支持：专业客服团队随时准备协助。",
+      "technologyLine": "先进技术：定期更新确保流畅、安全的体验。",
+      "joinUs": "立即加入"
+    }
+  },
+  "luckyWheel": {
+    "terms": {
+      "rule1": "参与者必须拥有 KAYA789 的注册账号。",
+      "rule2": "每位会员每天仅可获得 1 次转盘机会。",
+      "rule3": "会员需在当天至少成功存款 1 次后方可参与。",
+      "rule4": "存款金额从 10,000 起即可参加 Lucky Wheel。",
+      "rule5": "免费转盘次数不可累计，每天 00:00（系统时间）重置。",
+      "winSectionTitle": "中奖条款与条件",
+      "winRule1": "所有奖金在提现前需完成 1 倍流水（TO）。",
+      "example1Title": "示例 1",
+      "example1Line1": "会员 A 存款 100,000，未领取其他优惠，并在 Lucky Wheel 中获得 10,000。",
+      "example1Line2": "> 总余额 = 100,000 + 10,000 = 110,000",
+      "example1Line3": "> 总流水（TO）= 10,000（仅奖金部分需要流水）",
+      "example2Title": "示例 2",
+      "example2Line1": "会员 B 存款 100,000，领取 20% 复存优惠（10 倍流水），并在 Lucky Wheel 中获得 10,000。",
+      "example2Line2": "> 总余额 = 120,000 + 10,000 = 130,000",
+      "example2Line3": "> 总流水（TO）= 1,200,000 + 10,000 = 1,210,000（原优惠流水 + Lucky Wheel 流水）",
+      "example2Bullet1": "若发现会员存在操纵或作弊行为，KAYA789 有权追回奖金余额。",
+      "example2Bullet2": "KAYA789 拥有最终解释权，且结果不可申诉。"
+    }
+  }
+}

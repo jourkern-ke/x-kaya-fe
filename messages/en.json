@@ -1,0 +1,683 @@
+{
+  "setting": {
+    "maintenance": "Maintenance"
+  },
+  "loginModal": {
+    "username": "User name",
+    "password": "Password",
+    "retypePassword": "Retype Password",
+    "email": "Email",
+    "phone": "Phone",
+    "login": "Login",
+    "register": "Register",
+    "registerNow": "REGISTER NOW",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don’t have an account?",
+    "forgetPassword": "Forgot Password?",
+    "loginNow": "LOGIN NOW",
+    "required": "Required",
+    "invalidEmail": "Invalid email",
+    "passwordMin": "Password must be at least 6 characters",
+    "passwordNotMatch": "Password does not match",
+    "usernameRequired": "Username is required",
+    "validation": {
+      "invalidUsername": "Invalid username. Use 6–29 letters/numbers, no spaces or symbols.",
+      "invalidPassword": "Password must be at least 6 characters, can include letters/numbers/symbols, no spaces, case-sensitive.",
+      "confirmPasswordMismatch": "Confirm Password does not match the Password.",
+      "invalidEmailFormat": "Invalid email format. Please enter a valid address (e.g., name@example.com).",
+      "invalidPhone": "Invalid phone number. Use digits only, no spaces or symbols."
+    },
+    "errors": {
+      "loginFailed": "Login failed. Please check your information and try again.",
+      "loginFailedModal": "Login failed. Please check your information and try again.",
+      "registerFailed": "Invalid register information. Please check your information and try again.",
+      "successMessage": "New badge has been pusblished"
+    }
+  },
+  "Header": {
+    "home": "Top game",
+    "login": "Log in",
+    "register": "Register",
+    "withdraw": "Withdrawal",
+    "deposit": "Deposit",
+    "sport": "Sport",
+    "live-casino": "Live Casino",
+    "slots": "Slots",
+    "lottery": "Lottery",
+    "cock-fight": "Cock Fight",
+    "fishing": "Fishing",
+    "quick-game": "Quick Game",
+    "promotion": "Promotion"
+  },
+  "bottomTabs": {
+    "home": "Home",
+    "jackpot": "Jackpot",
+    "sport": "Sport",
+    "promotions": "Promotions",
+    "account": "Account"
+  },
+  "common": {
+    "searchGames": "Search for games"
+  },
+  "fishing": {
+    "selectProvider": "SELECT PROVIDER"
+  },
+  "slots": {
+    "selectProvider": "SELECT PROVIDER",
+    "loadMore": "Load more",
+    "playNow": "Play now"
+  },
+  "confirmPasswordWithdrawModal": {
+    "title": "Confirm Withdrawal",
+    "description": "Please enter your password to confirm withdrawal.",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "withdrawButton": "Withdraw"
+  },
+  "withdraw": {
+    "errors": {
+      "fetchMethods": "Error occurred while fetching withdrawal methods",
+      "missingFields": "No required fields for withdrawal",
+      "invalidAmount": "Withdrawal amount must be greater than 0",
+      "creationFailed": "Error occurred while creating withdrawal request",
+      "passwordCheck": "Some things error"
+    },
+    "success": {
+      "requestCreated": "Withdrawal request created successfully"
+    }
+  },
+  "warningWithdrawModal": {
+    "message": "You must complete a turnover amount of",
+    "message_more_info": "Please contact our CS if you need help checking your turnover.",
+    "okButton": "OK",
+    "cancelButton": "Cancel order",
+    "message2": "to be able to withdraw."
+  },
+  "warningDepositModal": {
+    "message1": "You cannot make a deposit because the betting requirements have not been met.",
+    "message2": "If you continue depositing, your balance will be reset to 0.",
+    "message3": "Are you sure you want to continue?",
+    "pendingDepositMessage": "You have a pending deposit with 100% bonus promotion. Are you sure you want to delete the promotion & create a new transaction?",
+    "okButton": "OK",
+    "cancelButton": "Cancel order"
+  },
+  "userInfo": {
+    "sidebar": {
+      "deposit": "Deposit",
+      "withdraw": "Withdrawal",
+      "history": "Betting History",
+      "account": "Account",
+      "transaction": "Transaction History",
+      "logout": "Log Out",
+      "connect": "Connect Official Account",
+      "provideBankAccount": "Please provide your verified bank account information when making Deposits or Withdrawals to ensure your benefits are fully protected."
+    },
+    "personalInfo": {
+      "title": "Personal Information",
+      "pageTitle": "PERSONAL INFORMATION",
+      "changePassword": "Change Password",
+      "withdrawAccount": "Withdrawal Account",
+      "bankAccount": "Bank Account",
+      "userName": "User name",
+      "displayName": "Display name",
+      "email": "Email",
+      "phoneNumber": "Phone number",
+      "withdrawalBank": "Withdrawal bank",
+      "withdrawalAccountNumber": "Withdrawal account number",
+      "accountName": "Account name",
+      "confidentialityMessage": "All your information at KAYA789 is kept strictly confidential.",
+      "requestToUpdate": "Request to Update",
+      "whyLinkBankTitle": "Why do I need to link my bank account?",
+      "whyLinkBankReason1": "Your bank information is kept strictly confidential.",
+      "whyLinkBankReason2": "Adding a bank account serves to verify your information and protect you from fraudulent activities.",
+      "whyLinkBankReason3": "Please provide accurate account information and double-check carefully."
+    },
+    "changePassword": {
+      "pageTitle": "CHANGE PASSWORD",
+      "loginPassword": "Login password",
+      "withdrawalPassword": "Withdrawal password",
+      "currentPassword": "Current password",
+      "currentPasswordPlacehoder": "Enter current password",
+      "newPassword": "New password",
+      "newPasswordPlacehoder": "Enter new password",
+      "confirmPassword": "Confirm new password",
+      "changePassword": "Update Password",
+      "changePasswordSuccess": "Successfully changed password!",
+      "changePasswordError": "Failed to change password. Please check the format or contact to our supporting team",
+      "changeWithdrawPasswordSuccess": "Successfully changed password!",
+      "changeWithdrawPasswordError": "Failed to change password. Please check the format or contact to our supporting team"
+    },
+    "withdrawAccount": {
+      "title": "Bank",
+      "titleHeader": "WITHDRAWAL",
+      "selectDestination": "Withdrawal Destination",
+      "amount": "Amount",
+      "minWithdraw": "Minimum Withdrawal IDR 50,000",
+      "withdraw": "Withdrawal",
+      "withdrawalBank": "Withdrawal bank",
+      "withdrawalAccountNumber": "Withdrawal account number",
+      "accountName": "Bank Owner Name",
+      "confidentialityMessage": "All your information at KAYA789 is kept strictly confidential.",
+      "requestToUpdate": "Request to Update",
+      "whyLinkBankTitle": "Why do I need to link my bank account?",
+      "whyLinkBankReason1": "Your bank information is kept strictly confidential.",
+      "whyLinkBankReason2": "Adding a bank account serves to verify your information and protect you from fraudulent activities.",
+      "whyLinkBankReason3": "Please provide accurate account information and double-check carefully.",
+      "pleaseSelectMethod": "Please select a withdrawal method",
+      "quickAmounts": {
+        "50k": "50,000",
+        "75k": "75,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "300k": "300,000",
+        "400k": "400,000",
+        "500k": "500,000"
+      },
+      "validation": {
+        "minimumWithdraw": "Withdraw amount must be between {min} IDR and {max} IDR.",
+        "maximumWithdraw": "Withdraw amount must be between {min} IDR and {max} IDR.",
+        "insufficientBalance": "Withdrawal amount exceeds available balance"
+      }
+    },
+    "deposit": {
+      "titleHeader": "DEPOSIT",
+      "bank": "Bank",
+      "qrCode": "QR Code",
+      "eWallet": "E-wallet",
+      "bankAndEwallet": "Bank / E-wallet",
+      "qrisDeposit": "Qris Deposit",
+      "wallet": "Wallet",
+      "selectBankAccount": "Select Bank Account",
+      "selectYourBankAccount": "SELECT YOUR BANK ACCOUNT",
+      "selectDestinationAccount": "SELECT DESTINATION ACCOUNT",
+      "destinationAccount": "Destination Account",
+      "originalAccount": "Original Account",
+      "amount": "Amount",
+      "promotion": "Promotions (Optional)",
+      "note": "Note",
+      "getQRCode": "Get QR Code",
+      "createQRCode": "Create QR Code",
+      "selectEWallet": "Select E-wallet",
+      "chooseEWallet": "Choose E-Wallet",
+      "maintenanceTitle": "Maintenance in Progress",
+      "maintenanceDescription": "For your safety and better service, this feature is currently under maintenance. We're working to restore it as quickly as possible.",
+      "yourBankAccount": "Your Bank Account",
+      "pleaseSelectMethod": "Please select a deposit method",
+      "minAmountPlaceholder": "Minimum deposit Rp. 10,000",
+      "transferImage": "Transfer Image",
+      "dropImageHereOr": "Drop image here or",
+      "browseFiles": "Browse files",
+      "uploadCompleted": "Upload completed",
+      "addNote": "Add Note (Optional)",
+      "notePlaceholder": "Enter your note",
+      "deposit": "Deposit",
+      "select": "Select",
+      "noPromotion": "No promotions available",
+      "quickAmounts": {
+        "300k": "300,000",
+        "400k": "400,000",
+        "50k": "50,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "500k": "500,000"
+      },
+      "status": {
+        "online": "Online",
+        "offline": "Offline",
+        "maintenance": "Maintenance"
+      },
+      "qrCodeInfo": {
+        "title": "ACCOUNT HOLDER INFORMATION",
+        "amount": "Amount",
+        "bank": "Bank",
+        "eWallet": "E-Wallet",
+        "destinationAccount": "Destination Account",
+        "accountNumber": "Account Number",
+        "transactionId": "Transaction ID",
+        "transactionCode": "Transaction code",
+        "bankName": "Bank Name",
+        "accountName": "Account Name",
+        "content": "Content",
+        "copy": "Copy",
+        "makeTransaction": "Make a new transaction"
+      },
+      "promotionOptions": {
+        "select": "Select",
+        "welcomeBonus": "Welcome Bonus",
+        "depositBonus": "Deposit Bonus"
+      },
+      "eWalletOptions": {
+        "searchPlaceholder": "Search E-wallet..."
+      },
+      "validation": {
+        "minimumDeposit": "Deposit amount must be between {min} IDR and {max} IDR.",
+        "minimumDepositPromotion": "Minimum deposit to join this promotion is {min} IDR. Deposits less than this amount are not eligible for rewards.",
+        "minimumDepositQrcode": "Deposit amount must be between {min} IDR and {max} IDR."
+      }
+    },
+    "bettingHistory": {
+      "title": "BETTING HISTORY",
+      "subtitle": "History is only displayed for the past 24 hours.",
+      "copySuccess": "Bet ID copied",
+      "columns": {
+        "time": "Time",
+        "betId": "Bet ID",
+        "game": "Game",
+        "betAmount": "Bet Amount",
+        "winLose": "Win/Lose",
+        "rewards": "Rewards"
+      },
+      "emptyMessage": "Betting history is empty",
+      "emptySubMessage": "You have not placed any bets on the system yet",
+      "betNow": "Bet Now"
+    },
+    "transactionHistory": {
+      "title": "TRANSACTION HISTORY",
+      "subtitle": "History is only displayed for the past 24 hours.",
+      "filters": {
+        "selectTransactionType": "SELECT TRANSACTION TYPE",
+        "selectStatus": "SELECT STATUS",
+        "transactionType": "Transaction Type",
+        "status": "Status",
+        "all": "All"
+      },
+      "columns": {
+        "transactionId": "Transaction ID",
+        "time": "Time",
+        "amount": "Amount",
+        "transactionType": "Transaction Type",
+        "paymentMethod": "Payment method",
+        "status": "Status"
+      },
+      "status": {
+        "init": "Init",
+        "successful": "Successful",
+        "fail": "Fail",
+        "waiting": "Pending"
+      },
+      "transactionTypes": {
+        "deposit": "Deposit",
+        "withdraw": "Withdrawal",
+        "promo": "Promotion",
+        "cashback": "Cashback",
+        "luckyWheel": "Lucky Wheel",
+        "minigame": "Minigame"
+      },
+      "paymentMethods": {
+        "banking": "Banking",
+        "eWallet": "EWallet",
+        "bankTransfer": "Bank Transfer",
+        "qr": "QR Code",
+        "wallet": "Wallet",
+        "luckyWheel": "Lucky Wheel"
+      },
+      "emptyMessage": "Transaction history is empty",
+      "emptySubMessage": "You have not made any transactions on the system yet",
+      "depositNow": "Deposit Now"
+    }
+  },
+  "Footer": {
+    "description": "KAYA789 is a leading and reputable bookmaker in Europe, offering top-quality betting products such as Sports, Live Casino, Lottery, Keno, and more...",
+    "sections": {
+      "brand": "KAYA789",
+      "information": "INFORMATION",
+      "supportLinks": "SUPPORT & LINKS"
+    },
+    "brand": {
+      "aboutUs": "About Us",
+      "privacyPolicy": "Privacy Policy",
+      "terms": "Terms & Condition"
+    },
+    "information": {
+      "promotion": "Promotion",
+      "news": "News",
+      "faq": "FAQ"
+    },
+    "news": {
+      "news": "News",
+      "bettingTips": "Betting Tips",
+      "letteryPrediction": "Lettery Prediction",
+      "publishedOn": "Published on",
+      "detail": "Detail",
+      "category": "Category",
+      "categories": {
+        "announcement": "Announcement",
+        "promotion": "Promotion",
+        "update": "Update",
+        "event": "Event"
+      },
+      "articles": {
+        "whatIsCashOut": "What is a Cash Out - Revealing What Is The Truth Behind",
+        "bettingTipsStrategies": "Essential Betting Tips and Strategies",
+        "platformUpdates2024": "Platform Updates and New Features 2024",
+        "upcomingTournaments": "Upcoming Tournaments and Events",
+        "maintenanceAnnouncement": "Scheduled Maintenance Announcement",
+        "newBonusCampaigns": "New Bonus Campaigns Available",
+        "systemImprovements": "System Performance Improvements",
+        "specialCompetitions": "Special Competitions This Month"
+      },
+      "detailPage": {
+        "articleNotFound": "Article Not Found",
+        "articleNotFoundDescription": "The article you're looking for doesn't exist.",
+        "author": "KAYA789 Team",
+        "readTime": "min read",
+        "whatIsCashOut": {
+          "title": "What is Cash Out - Revealing The Right Time To Use This Feature",
+          "intro": "Cash out is an essential feature when betting on sports. At KAYA789, users can flexibly withdraw their funds early before the match ends. So, when should and shouldn't this method be used? Experts will share detailed insights in this article.",
+          "definition": "What is cash out?",
+          "definitionContent": "This is an important and popular feature in the online sports betting field. Simply put, users can withdraw their funds before the match concludes. Cash out is integrated by many modern bookmakers to help minimize risks or lock in profits when a suitable opportunity arises. Instead of waiting until the match ends to know the result, users can proactively end their bet earlier.",
+          "howItWorks": "How Does Cash Out Work?",
+          "howItWorksContent": "When you place a bet, the bookmaker will offer you a cash out value that changes throughout the event. This value goes up and down based on how likely your bet is to win at any given moment.",
+          "example": "For example, if you bet on a football team to win and they score an early goal, your cash out value will increase. If the opposing team scores, your cash out value will decrease.",
+          "whenToUse": "When Should You Use Cash Out?",
+          "whenToUseContent": "There are several scenarios where using cash out might be beneficial:",
+          "whenToUseList": [
+            "When you want to guarantee a profit",
+            "When you want to minimize potential losses",
+            "When the situation changes during the event",
+            "When you need the money immediately"
+          ],
+          "importantNote": "However, it's important to remember that cash out values are typically lower than the potential full payout, so you should use this feature strategically.",
+          "proTip": "Don't always cash out at the first sign of profit. Sometimes it's worth waiting for the full potential of your bet to be realized. Consider the risk-reward ratio before making your decision.",
+          "additionalInfo": "When placing a bet on any match, the system continuously monitors the developments and updates the corresponding refund amount if cashing out is chosen. This amount will change based on the current odds, the match situation, and the timing. If the investor is in a winning position, the refund amount will be higher, and vice versa.",
+          "types": "At KAYA789, the feature is divided into two forms: full cash out or partial cash out. With full cash out, the entire bet is concluded at the moment of cashing out. Partial cash out allows users to withdraw a portion of their funds while keeping the rest to continue playing."
+        },
+        "bettingTips": {
+          "title": "Essential Betting Tips and Strategies for Beginners",
+          "intro": "Learn the fundamental betting strategies that every beginner should know...",
+          "content": "Full article content here..."
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "categories": {
+        "all": "All",
+        "registration": "Registration",
+        "account": "Account",
+        "deposit": "Deposit",
+        "withdrawal": "Withdrawal"
+      }
+    },
+    "support": {
+      "handle": "@KAYA789",
+      "email": "support@KAYA789.com",
+      "liveChat": "Live Chat"
+    },
+    "copyright": "©2025 KAYA 789. All rights reserved"
+  },
+  "Support": {
+    "title": "SUPPORT",
+    "informationCenter": "Information Center",
+    "quickConnect": "Or quickly connect to KORA 161 via channels",
+    "channels": {
+      "liveChat": {
+        "title": "Live Chat",
+        "subtitle": "Chat with us"
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@KAYA789"
+      },
+      "gmail": {
+        "title": "Gmail",
+        "email": "support@KORA.com"
+      },
+      "facebook": {
+        "title": "Facebook"
+      },
+      "youtube": {
+        "title": "YouTube"
+      },
+      "tiktok": {
+        "title": "TikTok"
+      }
+    }
+  },
+  "InformationCenter": {
+    "title": "Help Center",
+    "menu": {
+      "aboutUs": "About Us",
+      "privacyPolicy": "Privacy Policy",
+      "termsCondition": "Terms & Condition",
+      "registrationInstructions": "Registration Instructions",
+      "InformationCenter": "Information Center"
+    },
+    "quickConnect": "Connect with us"
+  },
+  "Transaction": {
+    "title": "TRANSACTION"
+  },
+  "Account": {
+    "title": "Account",
+    "balance": "0.0",
+    "username": "Epkfvhe35",
+    "menu": {
+      "deposit": "Deposit",
+      "withdraw": "Withdrawal",
+      "transactionHistory": "Transaction History",
+      "bettingHistory": "Betting History",
+      "logout": "Logout",
+      "changePassword": "Change Password",
+      "language": "Language:",
+      "selectLanguage": "SELECT LANGUAGE",
+      "support": "Help Center"
+    },
+    "depositMethods": {
+      "bank": "Bank",
+      "qrCode": "QR code",
+      "eWallet": "E-wallet",
+      "wallet": "Wallet"
+    },
+    "withdrawMethods": {
+      "bank": "Bank"
+    }
+  },
+  "addbankaccount": {
+    "subtitle": "Please add a bank account to enable withdrawals.",
+    "yourbankaccount": "Your bank account",
+    "selectBankName": "Select Bank name",
+    "yourname": "Your name",
+    "enteryourname": "Enter your name account",
+    "youraccountnumber": "Your account number",
+    "enteryouraccountnumber": "Enter Bank account number",
+    "withdrawalpassword": "Withdrawal password",
+    "enterwithdrawalpassword": "Enter Withdrawalal password ",
+    "confirmwithdrawalpassword": "Confirm withdrawal password",
+    "enterconfirmwithdrawalpassword": "Enter Withdrawalal password again",
+    "continue": "Continue",
+    "confirmTitle": "Please carefully review all the provided information.",
+    "confirmSubtitle": "Once confirmed, this action cannot be undone and the data will be submitted for processing.",
+    "bankName": "Bank name",
+    "bankOwnerName": "Bank owner name",
+    "bankAccountNumber": "Bank account number",
+    "goBack": "Go Back",
+    "confirm": "Confirm",
+    "validation": {
+      "required": "Required",
+      "passwordMinLength": "Password must be at least 6 characters, include letters/numbers/symbols, no spaces, case-sensitive, and avoid common passwords",
+      "confirmPasswordMismatch": "Confirm Password does not match the Password.",
+      "bankSelectionRequired": "Bank selection is required"
+    },
+    "addBankAccountSuccess": "Bank account added",
+    "addBankAccountError": "Failed to save bank account information. Please try again later.",
+    "emptyBankList": "Empty",
+    "submitting": "Submitting..."
+  },
+  "aboutUs": {
+    "title": "ABOUT KAYA789",
+    "header": {
+      "about": "ABOUT US",
+      "privacyPolicy": "PRIVACY POLICY",
+      "termsCondition": "TERMS & CONDITION",
+      "registrationInstructions": "REGISTRATION INSTRUCTIONS"
+    },
+    "navigation": {
+      "aboutKAYA789": "About KAYA789",
+      "aboutUs": "About us",
+      "privacyPolicy": "Privacy policy",
+      "termsCondition": "Terms & Condition"
+    },
+    "faq": {
+      "registrationGuide": {
+        "title": "GUIDE TO REGISTERING A NEW ACCOUNT",
+        "content": "<p>Register your Kora161 account now and enjoy Europe's leading online betting services.</p><p>With a wide range of entertainment options, from sports betting to casino, keno, and hundreds of new slot games... along with massive promotions.</p><p>We are confident we can give you an outstanding experience unmatched by other bookmakers.</p><h3><strong>Step 1: On the Kora161 homepage, click the REGISTER section at the top-right corner of the screen.</strong></h3><h3><strong>Step 2: Fill in all details.</strong></h3><ul><li><strong>• Username:</strong> Minimum 6 characters.</li><li><strong>• Password/Confirm Password:</strong> Minimum 6 characters.</li><li><strong>• Phone Number:</strong> Enter a valid phone number for verification when withdrawing funds.</li></ul><p>Click the REGISTER button. Within seconds, the system will automatically register and log you into your Kora161 account.</p><p><strong>Note:</strong> Please ensure you are of legal age and able to take responsibility when registering as a member at Kora161.</p>"
+      
+      }
+    },
+    "sections": {
+      "subtitle": "KAYA789 – DEFINING CLASS IN THE MODERN BETTING WORLD",
+      "description": "In today’s digital entertainment era, KAYA789 is more than just a betting platform – it’s a complete ecosystem where technology, speed, and user experience take center stage. We create a fair, transparent, and optimized space for true players.",
+      "mission": "OUR MISSION – REVOLUTIONIZING ONLINE BETTING",
+      "missionDescription": "It’s no longer just about luck – every bet at KAYA789 is a journey towards victory, backed by advanced, secure, and lightning-fast systems.",
+      "vision": "OUR VISION – LEADING THE BETTING 4.0 ERA",
+      "visionDescription": "It’s no longer just about luck – every bet at KAYA789 is a journey towards victory, backed by advanced, secure, and lightning-fast systems.",
+      "legality": {
+        "title": "1. Legality",
+        "content": "Committed to building a healthy and legal betting market in Vietnam, KAYA789 ensures 100% legality, reliability, and quick deposits and withdrawals for customers."
+      },
+      "fairBetting": {
+        "title": "2. Fair Betting",
+        "content": "Authorized by EGBA, KAYA789 is the only European betting house with an online betting license in the Vietnamese market, ensuring that all deposits and withdrawals transactions are legal and compliant with financial laws."
+      },
+      "quickTransactions": {
+        "title": "3. Quick Deposits and Withdrawals",
+        "content": "The automated process handles all deposit and withdrawal transactions swiftly. Deposits are completed within 2 minutes, and withdrawals are processed within 5 minutes."
+      },
+      "security": {
+        "title": "4. Security Platform",
+        "content": "In the shift to information in EGBA, KAYA789 guarantees that all information regarding user account and transactions is kept strictly confidential. Additionally, KAYA789 guarantees that no third party, including internet service providers, can understand the encrypted message."
+      },
+      "professionalStaff": {
+        "title": "5. Professional Staff",
+        "content": "Trained by European standards, KAYA789's customer service team is available 24/7 to assist with your inquiries. More importantly, KAYA789 support staff guidance from our customer service representatives. Additionally, you can reach out via support through Live chat or Telegram."
+      }
+    },
+    "promotion": {
+      "bigBets": "BIG BETS",
+      "biggerWin": "BIGGER WIN",
+      "title": "PROMOTIONS",
+      "maximumReward": "Maximum Reward",
+      "numberOfBetting": "Number of betting rounds",
+      "rounds": "Rounds",
+      "comingSoon": "Coming Soon",
+      "dailyBonus": {
+        "title": "THƯỞNG HÀNG NGÀY",
+        "subtitle": "KHÔNG GIỚI HẠN",
+        "description": "LÊN ĐẾN 10%",
+        "details": "UNLIMITED DAILY BONUS UP TO 10%",
+        "validUntil": "Valid until"
+      },
+      "weeklyDeposit": {
+        "title": "35%",
+        "subtitle": "THƯỞNG NẠP TIỀN",
+        "description": "HÀNG TUẦN",
+        "details": "UNLIMITED DAILY BONUS UP TO 35%",
+        "validUntil": "Valid until"
+      },
+      "vipCashback": {
+        "title": "VIP 1.1%",
+        "subtitle": "SIÊU HOÀN TRẢ",
+        "description": "KHÔNG GIỚI HẠN",
+        "details": "UNLIMITED DAILY BONUS UP TO 10%",
+        "validUntil": "Valid until"
+      },
+      "dailyBonus2": {
+        "title": "THƯỞNG HÀNG NGÀY",
+        "subtitle": "KHÔNG GIỚI HẠN",
+        "description": "LÊN ĐẾN 10%",
+        "details": "UNLIMITED DAILY BONUS UP TO 10%",
+        "validUntil": "Valid until"
+      }
+    },
+    "privacyPolicy": {
+      "title": "PRIVACY POLICY",
+      "intro": "At KAYA789, your data privacy and security are our top priorities. We are committed to creating a safe and transparent betting environment.",
+      "dataSecurity": {
+        "title": "1. Data Security",
+        "content": "• Your account details, betting history, and transactions are protected with advanced encryption.\n• Users must comply with our security guidelines.\n• Fraud or system abuse will result in account suspension and forfeiture of bonuses."
+      },
+      "dataUsage": {
+        "title": "2. Data Usage",
+        "content": "• Your data is used to improve service, speed up transactions, and resolve issues.\n• All data is encrypted and only accessed with your permission.\n• Our staff is bound by strict confidentiality agreements.\n• Never share your account information with others."
+      },
+      "disclaimer": {
+        "title": "3. Disclaimer",
+        "content": "• We are not responsible for third-party content.\n• Our services are not available in jurisdictions where betting is prohibited.\n• Users are responsible for complying with local laws and accepting the risks of betting.\n• In case of display discrepancies, official system data will prevail.\n• We reserve the right to modify services without prior notice."
+      },
+      "byUsing": "By using KAYA789, you agree to our policies and terms."
+    },
+    "termsCondition": {
+      "title": "TERMS & CONDITION",
+      "intro": "By using KAYA789, you confirm that you are not using the platform for any illegal purposes in your jurisdiction. Please understand your local laws before creating an account.",
+      "eligibility": {
+        "title": "1. Eligibility to Participate",
+        "content": "By using KAYA789, you confirm that you are not using the platform for any illegal purposes in your jurisdiction. Please understand your local laws before creating an account."
+      },
+      "legalCompliance": {
+        "title": "2. Legal Compliance",
+        "content": "• Users must be 18 years or older and legally capable.\n• Access by minors or on behalf of organizations is strictly prohibited.\n• Spreading illegal, negative, or discriminatory content is not allowed.\n• Users are fully responsible for complying with their local laws."
+      },
+      "userResponsibility": {
+        "title": "3. User Responsibility",
+        "subtitle": "KAYA789 welcomes responsible, honest players:",
+        "content": "• Understand the risks of gambling.\n• Do not use funds from illegal sources or for money laundering.\n• Do not share your account with others.\n• Do not damage the system, sabotage, or steal user data.\n• Employees, partners, or affiliates are not allowed to play to avoid conflicts of interest."
+      },
+      "accountRegistration": {
+        "title": "4. Account Registration",
+        "content": "• Creating an account means agreeing to all KAYA789 terms & conditions.\n• Personal information must be complete, accurate, and truthful.\n• You are responsible for your account's security – never share credentials, even with our staff.\n• We reserve the right to reject, suspend, or verify any account if violations are found.\n• Identity verification may be required to ensure legal eligibility."
+      },
+      "ourCommitment": {
+        "title": "5. Our Commitment:",
+        "content": "• Protect your data with advanced encryption systems.\n• Offer fair gameplay, transparency, and real-value promotions.\n• Reserve the right to update terms at any time – updates will be posted on our main page."
+      },
+      "contentOwnership": {
+        "title": "6. Content Ownership & Modification Rights",
+        "content": "• All content and data on KAYA789 are owned by the company or licensed partners.\n• We may change, limit, or suspend services at any time without notice.\n• Copying, distributing, or using our content without permission is strictly prohibited.\n• Some services may be restricted in certain regions due to legal limitations.\n• Users are responsible for staying up to date with our terms & conditions."
+      }
+    },
+    "aboutContent": {
+      "title": "KAYA789 – DEFINING CLASS IN THE MODERN BETTING WORLD",
+      "description": "In today's digital entertainment era, KAYA789 is more than just a betting platform – it's a complete ecosystem where technology, speed, and user experience take center stage. We create a fair, transparent, and optimized space for true players.",
+      "mission": "OUR MISSION – REVOLUTIONIZING ONLINE BETTING",
+      "missionDescription": "It's no longer just about luck – every bet at KAYA789 is a journey towards victory, backed by advanced, secure, and lightning-fast systems.",
+      "vision": "OUR VISION – LEADING THE BETTING 4.0 ERA",
+      "visionDescription": "We aim to become Asia's leading integrated betting platform – where entertainment, transactions, and gaming come together in one seamless system.",
+      "payment": "FLEXIBLE PAYMENT METHODS – MAXIMUM SECURITY",
+      "paymentDescription": "We support e-wallets and bank transfers, all protected with the latest encryption technology and multi-layer authentication – ensuring every transaction is fast, secure, and transparent.",
+      "products": "DIVERSE PRODUCTS – LIMITLESS EXPERIENCES",
+      "sportsLine": "Sports: Competitive odds, up to 0.5% cashback.",
+      "casinoLine": "Live Casino: Interactive interface, professional dealers.",
+      "gamesLine": "Card Games, Slots, Lottery: Wide selection, high winning potential daily.",
+      "commitments": "OUR CORE COMMITMENTS",
+      "transparencyLine": "Transparency: No manipulation, no fraud.",
+      "efficiencyLine": "Efficiency: Fast bets, instant withdrawals, attractive cashback.",
+      "supportLine": "24/7 Support: Professional CS team always ready to assist.",
+      "technologyLine": "Advanced Technology: Regular updates ensure smooth, secure experiences.",
+      "joinUs": "JOIN US NOW"
+    }
+  },
+  "luckyWheel": {
+    "terms": {
+      "rule1": "Participants must have a registered account at KAYA789.",
+      "rule2": "Each member is entitled to only 1 (one) spin per day.",
+      "rule3": "Members must complete at least 1 successful deposit today to play.",
+      "rule4": "Deposits starting from 10,000 are eligible for Lucky Wheel.",
+      "rule5": "Free spins cannot be accumulated and will reset every day at 00:00 (system time).",
+      "winSectionTitle": "WINNING TERMS & CONDITIONS",
+      "winRule1": "All winnings must complete 1x Turnover (TO) before withdrawal.",
+      "example1Title": "EXAMPLE 1",
+      "example1Line1": "Member A deposits 100,000, does not claim other bonuses, and wins 10,000 from Lucky Wheel.",
+      "example1Line2": "> total balance = 100,000 + 10,000 = 110,000",
+      "example1Line3": "> total turnover (TO) = 10,000 only (only bonus amount is subject to TO)",
+      "example2Title": "EXAMPLE 2",
+      "example2Line1": "Member B deposits 100,000, claims a 20% redeposit bonus (10x TO), and wins 10,000 from Lucky Wheel.",
+      "example2Line2": "> total balance = 120,000 + 10,000 = 130,000",
+      "example2Line3": "> total turnover (TO) = 1,200,000 + 10,000 = 1,210,000 (initial TO + Lucky Wheel TO)",
+      "example2Bullet1": "KAYA789 reserves the right to reclaim bonus balance if manipulation or fraud is detected.",
+      "example2Bullet2": "All KAYA789 decisions are final and cannot be contested."
+    }
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "setting": {
+    "maintenance": "점검 중"
+  },
+  "loginModal": {
+    "username": "사용자 이름",
+    "password": "비밀번호",
+    "retypePassword": "비밀번호 재입력",
+    "email": "이메일",
+    "phone": "전화번호",
+    "login": "로그인",
+    "register": "회원가입",
+    "registerNow": "지금 가입하기",
+    "alreadyHaveAccount": "계정이 있으신가요?",
+    "dontHaveAccount": "계정이 없으신가요?",
+    "forgetPassword": "비밀번호를 잊으셨나요?",
+    "loginNow": "지금 로그인",
+    "required": "필수 항목",
+    "invalidEmail": "유효하지 않은 이메일",
+    "passwordMin": "비밀번호는 최소 6자 이상이어야 합니다",
+    "passwordNotMatch": "비밀번호가 일치하지 않습니다",
+    "usernameRequired": "사용자 이름이 필요합니다",
+    "validation": {
+      "invalidUsername": "유효하지 않은 사용자 이름. 6~29자의 문자/숫자를 사용하고 공백이나 기호는 사용할 수 없습니다.",
+      "invalidPassword": "비밀번호는 최소 6자 이상이어야 하며 문자/숫자/기호를 포함할 수 있고 공백 없이 대소문자를 구분합니다.",
+      "confirmPasswordMismatch": "확인 비밀번호가 비밀번호와 일치하지 않습니다.",
+      "invalidEmailFormat": "유효하지 않은 이메일 형식입니다. 유효한 주소를 입력하세요 (예: name@example.com).",
+      "invalidPhone": "유효하지 않은 전화번호입니다. 숫자만 사용하고 공백이나 기호는 사용할 수 없습니다."
+    },
+    "errors": {
+      "loginFailed": "로그인 실패. 정보를 확인하고 다시 시도하세요.",
+      "loginFailedModal": "로그인 실패. 정보를 확인하고 다시 시도하세요.",
+      "registerFailed": "유효하지 않은 등록 정보입니다. 정보를 확인하고 다시 시도하세요.",
+      "successMessage": "새 배지가 게시되었습니다"
+    }
+  },
+  "Header": {
+    "home": "인기 게임",
+    "login": "로그인",
+    "register": "회원가입",
+    "withdraw": "출금",
+    "deposit": "입금",
+    "sport": "스포츠",
+    "live-casino": "라이브 카지노",
+    "slots": "슬롯",
+    "lottery": "복권",
+    "cock-fight": "닭싸움",
+    "fishing": "낚시",
+    "quick-game": "빠른 게임",
+    "promotion": "프로모션"
+  },
+  "bottomTabs": {
+    "home": "홈",
+    "jackpot": "잭팟",
+    "sport": "스포츠",
+    "promotions": "프로모션",
+    "account": "계정"
+  },
+  "common": {
+    "searchGames": "게임 검색"
+  },
+  "fishing": {
+    "selectProvider": "제공업체 선택"
+  },
+  "slots": {
+    "selectProvider": "제공업체 선택",
+    "loadMore": "더 보기",
+    "playNow": "지금 플레이"
+  },
+  "confirmPasswordWithdrawModal": {
+    "title": "출금 확인",
+    "description": "출금을 확인하려면 비밀번호를 입력하세요.",
+    "passwordLabel": "비밀번호",
+    "passwordPlaceholder": "비밀번호 입력",
+    "withdrawButton": "출금"
+  },
+  "withdraw": {
+    "errors": {
+      "fetchMethods": "출금 방법을 가져오는 중 오류가 발생했습니다",
+      "missingFields": "출금에 필요한 필드가 없습니다",
+      "invalidAmount": "출금 금액은 0보다 커야 합니다",
+      "creationFailed": "출금 요청 생성 중 오류가 발생했습니다",
+      "passwordCheck": "오류가 발생했습니다"
+    },
+    "success": {
+      "requestCreated": "출금 요청이 성공적으로 생성되었습니다"
+    }
+  },
+  "warningWithdrawModal": {
+    "message": "출금을 위해서는 베팅 턴오버 금액",
+    "message_more_info": "턴오버 확인이 필요한 경우 CS로 문의해 주세요.",
+    "okButton": "확인",
+    "cancelButton": "주문 취소",
+    "message2": "을(를) 충족해야 합니다."
+  },
+  "warningDepositModal": {
+    "message1": "베팅 요건이 충족되지 않아 입금할 수 없습니다.",
+    "message2": "계속 입금하면 잔액이 0으로 초기화됩니다.",
+    "message3": "계속하시겠습니까?",
+    "pendingDepositMessage": "100% 보너스 프로모션으로 대기 중인 입금이 있습니다. 프로모션을 삭제하고 새 거래를 생성하시겠습니까?",
+    "okButton": "확인",
+    "cancelButton": "주문 취소"
+  },
+  "userInfo": {
+    "sidebar": {
+      "deposit": "입금",
+      "withdraw": "출금",
+      "history": "베팅 내역",
+      "account": "계정",
+      "transaction": "거래 내역",
+      "logout": "로그아웃",
+      "connect": "공식 계정 연결",
+      "provideBankAccount": "혜택을 완전히 보호하기 위해 입출금 시 인증된 은행 계좌 정보를 제공하세요."
+    },
+    "personalInfo": {
+      "title": "개인 정보",
+      "pageTitle": "개인 정보",
+      "changePassword": "비밀번호 변경",
+      "withdrawAccount": "출금 계좌",
+      "bankAccount": "은행 계좌",
+      "userName": "사용자 이름",
+      "displayName": "표시 이름",
+      "email": "이메일",
+      "phoneNumber": "전화번호",
+      "withdrawalBank": "출금 은행",
+      "withdrawalAccountNumber": "출금 계좌 번호",
+      "accountName": "계좌 이름",
+      "confidentialityMessage": "KAYA789의 모든 정보는 엄격하게 기밀로 유지됩니다.",
+      "requestToUpdate": "업데이트 요청",
+      "whyLinkBankTitle": "왜 은행 계좌를 연결해야 하나요?",
+      "whyLinkBankReason1": "귀하의 은행 정보는 엄격하게 기밀로 유지됩니다.",
+      "whyLinkBankReason2": "은행 계좌 추가는 정보를 확인하고 사기 활동으로부터 보호하는 역할을 합니다.",
+      "whyLinkBankReason3": "정확한 계좌 정보를 제공하고 신중하게 다시 확인하세요."
+    },
+    "changePassword": {
+      "pageTitle": "비밀번호 변경",
+      "loginPassword": "로그인 비밀번호",
+      "withdrawalPassword": "출금 비밀번호",
+      "currentPassword": "현재 비밀번호",
+      "currentPasswordPlacehoder": "현재 비밀번호 입력",
+      "newPassword": "새 비밀번호",
+      "newPasswordPlacehoder": "새 비밀번호 입력",
+      "confirmPassword": "새 비밀번호 확인",
+      "changePassword": "비밀번호 업데이트",
+      "changePasswordSuccess": "비밀번호가 성공적으로 변경되었습니다!",
+      "changePasswordError": "비밀번호 변경 실패. 형식을 확인하거나 지원팀에 문의하세요",
+      "changeWithdrawPasswordSuccess": "비밀번호가 성공적으로 변경되었습니다!",
+      "changeWithdrawPasswordError": "비밀번호 변경 실패. 형식을 확인하거나 지원팀에 문의하세요"
+    },
+    "withdrawAccount": {
+      "title": "은행",
+      "titleHeader": "출금",
+      "selectDestination": "출금 목적지",
+      "amount": "금액",
+      "minWithdraw": "최소 출금 IDR 50,000",
+      "withdraw": "출금",
+      "withdrawalBank": "출금 은행",
+      "withdrawalAccountNumber": "출금 계좌 번호",
+      "accountName": "은행 소유자 이름",
+      "confidentialityMessage": "KAYA789의 모든 정보는 엄격하게 기밀로 유지됩니다.",
+      "requestToUpdate": "업데이트 요청",
+      "whyLinkBankTitle": "왜 은행 계좌를 연결해야 하나요?",
+      "whyLinkBankReason1": "귀하의 은행 정보는 엄격하게 기밀로 유지됩니다.",
+      "whyLinkBankReason2": "은행 계좌 추가는 정보를 확인하고 사기 활동으로부터 보호하는 역할을 합니다.",
+      "whyLinkBankReason3": "정확한 계좌 정보를 제공하고 신중하게 다시 확인하세요.",
+      "pleaseSelectMethod": "출금 방법을 선택하세요",
+      "quickAmounts": {
+        "50k": "50,000",
+        "75k": "75,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "300k": "300,000",
+        "400k": "400,000",
+        "500k": "500,000"
+      },
+      "validation": {
+        "minimumWithdraw": "출금 금액은 {min} IDR에서 {max} IDR 사이여야 합니다.",
+        "maximumWithdraw": "출금 금액은 {min} IDR에서 {max} IDR 사이여야 합니다.",
+        "insufficientBalance": "출금 금액이 사용 가능한 잔액을 초과합니다"
+      }
+    },
+    "deposit": {
+      "titleHeader": "입금",
+      "bank": "은행",
+      "qrCode": "QR 코드",
+      "eWallet": "전자 지갑",
+      "bankAndEwallet": "은행 / 전자 지갑",
+      "qrisDeposit": "QRIS 입금",
+      "wallet": "지갑",
+      "selectBankAccount": "은행 계좌 선택",
+      "selectYourBankAccount": "은행 계좌를 선택하세요",
+      "selectDestinationAccount": "목적지 계좌 선택",
+      "destinationAccount": "목적지 계좌",
+      "originalAccount": "출금 계좌",
+      "amount": "금액",
+      "promotion": "프로모션 (선택 사항)",
+      "note": "메모",
+      "getQRCode": "QR 코드 받기",
+      "createQRCode": "QR 코드 생성",
+      "selectEWallet": "전자 지갑 선택",
+      "chooseEWallet": "전자 지갑 선택",
+      "maintenanceTitle": "점검 중",
+      "maintenanceDescription": "귀하의 안전과 더 나은 서비스를 위해 이 기능은 현재 점검 중입니다. 최대한 빨리 복구하기 위해 노력하고 있습니다.",
+      "yourBankAccount": "귀하의 은행 계좌",
+      "pleaseSelectMethod": "입금 방법을 선택하세요",
+      "minAmountPlaceholder": "최소 입금 Rp. 10,000",
+      "transferImage": "이체 이미지",
+      "dropImageHereOr": "여기에 이미지를 놓거나",
+      "browseFiles": "파일 찾기",
+      "uploadCompleted": "업로드 완료",
+      "addNote": "메모 추가 (선택 사항)",
+      "notePlaceholder": "메모 입력",
+      "deposit": "입금",
+      "select": "선택",
+      "noPromotion": "이용 가능한 프로모션 없음",
+      "quickAmounts": {
+        "300k": "300,000",
+        "400k": "400,000",
+        "50k": "50,000",
+        "100k": "100,000",
+        "150k": "150,000",
+        "200k": "200,000",
+        "500k": "500,000"
+      },
+      "status": {
+        "online": "온라인",
+        "offline": "오프라인",
+        "maintenance": "점검 중"
+      },
+      "qrCodeInfo": {
+        "title": "계좌 소유자 정보",
+        "amount": "금액",
+        "bank": "은행",
+        "eWallet": "전자 지갑",
+        "destinationAccount": "목적지 계좌",
+        "accountNumber": "계좌 번호",
+        "transactionId": "거래 ID",
+        "transactionCode": "거래 코드",
+        "bankName": "은행 이름",
+        "accountName": "계좌 이름",
+        "content": "내용",
+        "copy": "복사",
+        "makeTransaction": "새 거래 만들기"
+      },
+      "promotionOptions": {
+        "select": "선택",
+        "welcomeBonus": "환영 보너스",
+        "depositBonus": "입금 보너스"
+      },
+      "eWalletOptions": {
+        "searchPlaceholder": "전자 지갑 검색..."
+      },
+      "validation": {
+        "minimumDeposit": "입금 금액은 {min} IDR에서 {max} IDR 사이여야 합니다.",
+        "minimumDepositPromotion": "이 프로모션에 참여하기 위한 최소 입금액은 {min} IDR입니다. 이 금액 미만의 입금은 보상을 받을 수 없습니다.",
+        "minimumDepositQrcode": "입금 금액은 {min} IDR에서 {max} IDR 사이여야 합니다."
+      }
+    },
+    "bettingHistory": {
+      "title": "베팅 내역",
+      "subtitle": "내역은 지난 24시간 동안만 표시됩니다.",
+      "copySuccess": "베팅 ID 복사됨",
+      "columns": {
+        "time": "시간",
+        "betId": "베팅 ID",
+        "game": "게임",
+        "betAmount": "베팅 금액",
+        "winLose": "승/패",
+        "rewards": "보상"
+      },
+      "emptyMessage": "베팅 내역이 비어 있습니다",
+      "emptySubMessage": "아직 시스템에 베팅을 하지 않았습니다",
+      "betNow": "지금 베팅"
+    },
+    "transactionHistory": {
+      "title": "거래 내역",
+      "subtitle": "내역은 지난 24시간 동안만 표시됩니다.",
+      "filters": {
+        "selectTransactionType": "거래 유형 선택",
+        "selectStatus": "상태 선택",
+        "transactionType": "거래 유형",
+        "status": "상태",
+        "all": "전체"
+      },
+      "columns": {
+        "transactionId": "거래 ID",
+        "time": "시간",
+        "amount": "금액",
+        "transactionType": "거래 유형",
+        "paymentMethod": "결제 방법",
+        "status": "상태"
+      },
+      "status": {
+        "init": "초기화",
+        "successful": "성공",
+        "fail": "실패",
+        "waiting": "대기 중"
+      },
+      "transactionTypes": {
+        "deposit": "입금",
+        "withdraw": "출금",
+        "promo": "프로모션",
+        "cashback": "캐시백",
+        "luckyWheel": "럭키휠",
+        "minigame": "미니게임"
+      },
+      "paymentMethods": {
+        "banking": "뱅킹",
+        "eWallet": "전자 지갑",
+        "bankTransfer": "은행 이체",
+        "qr": "QR 코드",
+        "wallet": "지갑",
+        "luckyWheel": "럭키휠"
+      },
+      "emptyMessage": "거래 내역이 비어 있습니다",
+      "emptySubMessage": "아직 시스템에서 거래를 하지 않았습니다",
+      "depositNow": "지금 입금"
+    }
+  },
+  "Footer": {
+    "description": "DUBAI789는 유럽의 선도적이고 신뢰할 수 있는 북메이커로, 스포츠, 라이브 카지노, 복권, 키노 등 최고 품질의 베팅 상품을 제공합니다...",
+    "sections": {
+      "brand": "KAYA789",
+      "information": "정보",
+      "supportLinks": "지원 및 링크"
+    },
+    "brand": {
+      "aboutUs": "회사 소개",
+      "privacyPolicy": "개인정보 처리방침",
+      "terms": "이용 약관"
+    },
+    "information": {
+      "promotion": "프로모션",
+      "news": "뉴스",
+      "faq": "자주 묻는 질문"
+    },
+    "news": {
+      "news": "뉴스",
+      "bettingTips": "베팅 팁",
+      "letteryPrediction": "복권 예측",
+      "publishedOn": "게시일",
+      "detail": "상세",
+      "category": "카테고리",
+      "categories": {
+        "announcement": "공지",
+        "promotion": "프로모션",
+        "update": "업데이트",
+        "event": "이벤트"
+      },
+      "articles": {
+        "whatIsCashOut": "캐시 아웃이란? 진실과 활용법 완전 정리",
+        "bettingTipsStrategies": "필수 베팅 팁과 전략",
+        "platformUpdates2024": "2024 플랫폼 업데이트 및 신규 기능",
+        "upcomingTournaments": "다가오는 토너먼트와 이벤트",
+        "maintenanceAnnouncement": "정기 점검 안내",
+        "newBonusCampaigns": "신규 보너스 캠페인 오픈",
+        "systemImprovements": "시스템 성능 개선 안내",
+        "specialCompetitions": "이번 달 특별 대회"
+      },
+      "detailPage": {
+        "articleNotFound": "기사를 찾을 수 없습니다",
+        "articleNotFoundDescription": "찾고 있는 기사가 존재하지 않습니다.",
+        "author": "KAYA789 팀",
+        "readTime": "분 읽기",
+        "whatIsCashOut": {
+          "title": "캐시 아웃이란? 이 기능을 써야 할 타이밍",
+          "intro": "캐시 아웃은 스포츠 베팅에서 매우 중요한 기능입니다. KAYA789에서는 경기 종료 전에도 사용자가 유연하게 자금을 회수할 수 있습니다. 그렇다면 언제 사용해야 하고, 언제 사용하면 안 될까요? 이 글에서 자세히 안내합니다.",
+          "definition": "캐시 아웃이란 무엇인가요?",
+          "definitionContent": "캐시 아웃은 온라인 스포츠 베팅에서 널리 사용되는 핵심 기능입니다. 쉽게 말해 경기 종료 전에 베팅을 조기 정산할 수 있습니다. 현대적인 북메이커들이 이 기능을 제공하는 이유는 위험을 줄이거나 적절한 시점에 수익을 확정할 수 있도록 돕기 위해서입니다.",
+          "howItWorks": "캐시 아웃은 어떻게 작동하나요?",
+          "howItWorksContent": "베팅을 하면 경기 흐름에 따라 캐시 아웃 금액이 실시간으로 변합니다. 해당 금액은 현재 시점에서 베팅이 적중할 가능성을 기준으로 오르거나 내립니다.",
+          "example": "예를 들어 축구 승리 베팅을 했고 우리 팀이 선제골을 넣으면 캐시 아웃 금액이 상승합니다. 반대로 상대가 득점하면 캐시 아웃 금액은 하락합니다.",
+          "whenToUse": "언제 캐시 아웃을 사용해야 하나요?",
+          "whenToUseContent": "다음과 같은 상황에서 캐시 아웃이 유용할 수 있습니다:",
+          "whenToUseList": [
+            "수익을 확정하고 싶을 때",
+            "잠재 손실을 최소화하고 싶을 때",
+            "경기 상황이 예상과 다르게 바뀌었을 때",
+            "즉시 자금이 필요할 때"
+          ],
+          "importantNote": "다만 캐시 아웃 금액은 보통 최종 적중 시 지급액보다 낮습니다. 따라서 전략적으로 사용하는 것이 중요합니다.",
+          "proTip": "수익 신호가 보이자마자 항상 캐시 아웃할 필요는 없습니다. 리스크 대비 보상을 고려해 결정하세요.",
+          "additionalInfo": "시스템은 경기 진행 상황과 배당 변화를 지속적으로 반영해 캐시 아웃 금액을 업데이트합니다. 승리 가능성이 높아질수록 금액은 올라가고, 반대면 내려갑니다.",
+          "types": "KAYA789에서는 전체 캐시 아웃과 부분 캐시 아웃 두 가지 방식을 제공합니다. 전체 캐시 아웃은 베팅 전체를 즉시 정산하고, 부분 캐시 아웃은 일부만 회수한 뒤 나머지 베팅을 유지할 수 있습니다."
+        },
+        "bettingTips": {
+          "title": "초보자를 위한 필수 베팅 팁과 전략",
+          "intro": "초보자가 꼭 알아야 할 핵심 베팅 전략을 확인해 보세요.",
+          "content": "전체 기사 내용은 곧 업데이트됩니다."
+        }
+      }
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "categories": {
+        "all": "전체",
+        "registration": "등록",
+        "account": "계정",
+        "deposit": "입금",
+        "withdrawal": "출금"
+      }
+    },
+    "support": {
+      "handle": "@KAYA789",
+      "email": "support@KAYA789.com",
+      "liveChat": "라이브 채팅"
+    },
+    "copyright": "©2025 KAYA 789. 모든 권리 보유"
+  },
+  "Support": {
+    "title": "지원",
+    "informationCenter": "정보 센터",
+    "quickConnect": "또는 채널을 통해 KORA 161에 빠르게 연결하세요",
+    "channels": {
+      "liveChat": {
+        "title": "라이브 채팅",
+        "subtitle": "채팅하기"
+      },
+      "telegram": {
+        "title": "텔레그램",
+        "handle": "@KAYA789"
+      },
+      "gmail": {
+        "title": "지메일",
+        "email": "support@KORA.com"
+      },
+      "facebook": {
+        "title": "페이스북"
+      },
+      "youtube": {
+        "title": "유튜브"
+      },
+      "tiktok": {
+        "title": "틱톡"
+      }
+    }
+  },
+  "InformationCenter": {
+    "title": "고객센터",
+    "menu": {
+      "aboutUs": "회사 소개",
+      "privacyPolicy": "개인정보 처리방침",
+      "termsCondition": "이용 약관",
+      "registrationInstructions": "등록 안내",
+      "InformationCenter": "정보 센터"
+    },
+    "quickConnect": "저희와 연결하세요"
+  },
+  "Transaction": {
+    "title": "거래"
+  },
+  "Account": {
+    "title": "계정",
+    "balance": "0.0",
+    "username": "Epkfvhe35",
+    "menu": {
+      "deposit": "입금",
+      "withdraw": "출금",
+      "transactionHistory": "거래 내역",
+      "bettingHistory": "베팅 내역",
+      "logout": "로그아웃",
+      "changePassword": "비밀번호 변경",
+      "language": "언어:",
+      "selectLanguage": "언어 선택",
+      "support": "고객센터"
+    },
+    "depositMethods": {
+      "bank": "은행",
+      "qrCode": "QR 코드",
+      "eWallet": "전자 지갑",
+      "wallet": "지갑"
+    },
+    "withdrawMethods": {
+      "bank": "은행"
+    }
+  },
+  "addbankaccount": {
+    "subtitle": "출금을 활성화하려면 은행 계좌를 추가하세요.",
+    "yourbankaccount": "귀하의 은행 계좌",
+    "selectBankName": "은행 이름 선택",
+    "yourname": "귀하의 이름",
+    "enteryourname": "계좌 이름 입력",
+    "youraccountnumber": "귀하의 계좌 번호",
+    "enteryouraccountnumber": "은행 계좌 번호 입력",
+    "withdrawalpassword": "출금 비밀번호",
+    "enterwithdrawalpassword": "출금 비밀번호 입력",
+    "confirmwithdrawalpassword": "출금 비밀번호 확인",
+    "enterconfirmwithdrawalpassword": "출금 비밀번호 다시 입력",
+    "continue": "계속",
+    "confirmTitle": "제공된 모든 정보를 신중하게 검토하세요.",
+    "confirmSubtitle": "확인 후에는 이 작업을 취소할 수 없으며 데이터가 처리를 위해 제출됩니다.",
+    "bankName": "은행 이름",
+    "bankOwnerName": "은행 소유자 이름",
+    "bankAccountNumber": "은행 계좌 번호",
+    "goBack": "뒤로 가기",
+    "confirm": "확인",
+    "validation": {
+      "required": "필수 항목",
+      "passwordMinLength": "비밀번호는 최소 6자 이상이어야 하며 문자/숫자/기호를 포함하고 공백 없이 대소문자를 구분하며 일반적인 비밀번호를 피해야 합니다",
+      "confirmPasswordMismatch": "확인 비밀번호가 비밀번호와 일치하지 않습니다.",
+      "bankSelectionRequired": "은행 선택이 필요합니다"
+    },
+    "addBankAccountSuccess": "은행 계좌가 추가되었습니다",
+    "addBankAccountError": "은행 계좌 정보 저장 실패. 나중에 다시 시도하세요.",
+    "submitting": "제출 중..."
+  },
+  "aboutUs": {
+    "title": "KAYA789 소개",
+    "header": {
+      "about": "회사 소개",
+      "privacyPolicy": "개인정보 처리방침",
+      "termsCondition": "이용 약관",
+      "registrationInstructions": "등록 안내"
+    },
+    "navigation": {
+      "aboutKAYA789": "KAYA789 소개",
+      "aboutUs": "회사 소개",
+      "privacyPolicy": "개인정보 처리방침",
+      "termsCondition": "이용 약관"
+    },
+    "faq": {
+      "registrationGuide": {
+        "title": "신규 계정 등록 안내",
+        "content": "<p>지금 Kora161 계정을 등록하고 유럽 최고 수준의 온라인 베팅 서비스를 이용해 보세요.</p><p>스포츠 베팅부터 카지노, 키노, 수백 가지 최신 슬롯 게임까지 다양한 즐길거리와 대형 프로모션을 제공합니다.</p><p>다른 북메이커와 차별화된 최고의 경험을 제공해 드릴 것을 약속합니다.</p><h3><strong>1단계: Kora161 메인 페이지 우측 상단의 회원가입 버튼을 클릭하세요.</strong></h3><h3><strong>2단계: 모든 정보를 입력하세요.</strong></h3><ul><li><strong>• 사용자 이름:</strong> 최소 6자 이상</li><li><strong>• 비밀번호/비밀번호 확인:</strong> 최소 6자 이상</li><li><strong>• 전화번호:</strong> 출금 시 본인 확인에 사용할 정확한 번호를 입력하세요.</li></ul><p>회원가입 버튼을 누르면 몇 초 내에 자동으로 가입이 완료되고 Kora161 계정에 로그인됩니다.</p><p><strong>참고:</strong> Kora161 회원가입은 성인만 가능하며, 본인의 책임 하에 이용해야 합니다.</p>"
+      }
+    },
+    "sections": {
+      "subtitle": "KAYA789 - 현대 베팅의 새로운 기준",
+      "description": "디지털 엔터테인먼트 시대에 KAYA789은 단순한 베팅 플랫폼을 넘어 기술, 속도, 사용자 경험이 결합된 완전한 생태계를 제공합니다. 우리는 플레이어를 위한 공정하고 투명하며 최적화된 환경을 만듭니다.",
+      "mission": "우리의 미션 - 온라인 베팅의 혁신",
+      "missionDescription": "KAYA789의 베팅은 단순한 운이 아닌 승리를 향한 전략적 여정입니다. 이를 위해 고도화된 보안 시스템과 빠른 처리 성능을 제공합니다.",
+      "vision": "우리의 비전 - 베팅 4.0 시대를 선도",
+      "visionDescription": "KAYA789은 엔터테인먼트와 거래, 게임 경험이 하나로 연결되는 차세대 통합 베팅 플랫폼을 지향합니다.",
+      "legality": {
+        "title": "1. 합법성",
+        "content": "KAYA789은 건전하고 합법적인 베팅 시장 조성에 기여하며, 높은 신뢰도와 안정적인 입출금 서비스를 제공합니다."
+      },
+      "fairBetting": {
+        "title": "2. 공정한 베팅",
+        "content": "공식 라이선스 체계에 기반하여 모든 게임과 거래가 투명하게 운영되며, 입출금 역시 규정을 준수해 처리됩니다."
+      },
+      "quickTransactions": {
+        "title": "3. 빠른 입출금",
+        "content": "자동화된 프로세스를 통해 입출금이 신속하게 처리됩니다. 입금은 수분 내 반영되며, 출금도 빠르게 진행됩니다."
+      },
+      "security": {
+        "title": "4. 보안 플랫폼",
+        "content": "사용자 계정 및 거래 정보는 엄격한 보안 정책과 암호화 기술로 보호되며, 제3자가 내용을 확인할 수 없도록 안전하게 관리됩니다."
+      },
+      "professionalStaff": {
+        "title": "5. 전문 고객지원",
+        "content": "유럽 기준으로 교육된 고객지원팀이 24시간 365일 문의를 지원합니다. 라이브채팅과 텔레그램으로 언제든 도움을 받을 수 있습니다."
+      }
+    },
+    "promotion": {
+      "bigBets": "큰 베팅",
+      "biggerWin": "더 큰 승리",
+      "title": "프로모션",
+      "maximumReward": "최대 보상",
+      "numberOfBetting": "베팅 라운드 수",
+      "rounds": "라운드",
+      "comingSoon": "곧 공개",
+      "dailyBonus": {
+        "title": "일일 보너스",
+        "subtitle": "한도 없음",
+        "description": "최대 10%",
+        "details": "일일 무제한 보너스 최대 10%",
+        "validUntil": "유효 기간"
+      },
+      "weeklyDeposit": {
+        "title": "35%",
+        "subtitle": "입금 보너스",
+        "description": "주간",
+        "details": "일일 무제한 보너스 최대 35%",
+        "validUntil": "유효 기간"
+      },
+      "vipCashback": {
+        "title": "VIP 1.1%",
+        "subtitle": "슈퍼 캐시백",
+        "description": "한도 없음",
+        "details": "일일 무제한 보너스 최대 10%",
+        "validUntil": "유효 기간"
+      },
+      "dailyBonus2": {
+        "title": "일일 보너스",
+        "subtitle": "한도 없음",
+        "description": "최대 10%",
+        "details": "일일 무제한 보너스 최대 10%",
+        "validUntil": "유효 기간"
+      }
+    },
+    "privacyPolicy": {
+      "title": "개인정보 처리방침",
+      "intro": "KAYA789은 회원님의 개인정보와 데이터 보안을 최우선 가치로 생각합니다. 안전하고 투명한 베팅 환경을 제공하기 위해 최선을 다하고 있습니다.",
+      "dataSecurity": {
+        "title": "1. 데이터 보안",
+        "content": "• 계정 정보, 베팅 내역, 거래 정보는 고급 암호화 기술로 보호됩니다.\n• 사용자는 보안 가이드를 준수해야 합니다.\n• 사기 또는 시스템 악용 시 계정 정지 및 보너스 회수가 이루어질 수 있습니다."
+      },
+      "dataUsage": {
+        "title": "2. 데이터 이용",
+        "content": "• 서비스 개선, 거래 속도 향상, 문제 해결을 위해 데이터가 사용됩니다.\n• 모든 데이터는 암호화되며, 필요한 권한 범위 내에서만 접근됩니다.\n• 임직원은 엄격한 비밀유지 의무를 준수합니다.\n• 계정 정보를 타인과 공유하지 마세요."
+      },
+      "disclaimer": {
+        "title": "3. 면책 조항",
+        "content": "• 제3자 콘텐츠에 대해 당사는 책임지지 않습니다.\n• 베팅이 금지된 지역에서는 서비스를 이용할 수 없습니다.\n• 사용자는 현지 법률 준수 및 베팅 위험에 대한 책임이 있습니다.\n• 표시 정보와 시스템 데이터가 다를 경우, 시스템 공식 데이터가 우선합니다.\n• 당사는 사전 고지 없이 서비스를 변경할 수 있습니다."
+      },
+      "byUsing": "KAYA789을 이용함으로써 회원님은 본 정책 및 약관에 동의한 것으로 간주됩니다."
+    },
+    "termsCondition": {
+      "title": "이용 약관",
+      "intro": "KAYA789 이용 시, 회원님은 거주 지역의 법률을 위반하는 목적으로 서비스를 사용하지 않음을 확인합니다. 계정 생성 전 현지 법률을 반드시 확인해 주세요.",
+      "eligibility": {
+        "title": "1. 참여 자격",
+        "content": "회원은 만 18세 이상이어야 하며 법적으로 서비스 이용 자격이 있어야 합니다."
+      },
+      "legalCompliance": {
+        "title": "2. 법률 준수",
+        "content": "• 사용자는 만 18세 이상이며 법적 행위 능력이 있어야 합니다.\n• 미성년자 또는 단체 명의 이용은 엄격히 금지됩니다.\n• 불법, 혐오, 차별적 콘텐츠 유포는 허용되지 않습니다.\n• 사용자는 거주 지역 법률 준수에 대한 전적인 책임이 있습니다."
+      },
+      "userResponsibility": {
+        "title": "3. 사용자 책임",
+        "subtitle": "KAYA789은 책임감 있고 정직한 플레이어를 지향합니다:",
+        "content": "• 베팅의 위험을 충분히 이해하세요.\n• 불법 자금 또는 자금세탁 목적 자금을 사용하지 마세요.\n• 계정을 타인과 공유하지 마세요.\n• 시스템 훼손, 데이터 탈취, 서비스 방해 행위를 금지합니다.\n• 임직원, 파트너, 제휴 관계자는 이해충돌 방지를 위해 플레이가 제한될 수 있습니다."
+      },
+      "accountRegistration": {
+        "title": "4. 계정 등록",
+        "content": "• 계정 생성은 KAYA789 약관 전체에 동의함을 의미합니다.\n• 개인 정보는 정확하고 완전하며 사실이어야 합니다.\n• 계정 보안 책임은 사용자에게 있으며, 당사 직원에게도 비밀번호를 공유하면 안 됩니다.\n• 위반 사항이 확인되면 계정 거절, 정지, 추가 인증이 진행될 수 있습니다.\n• 법적 자격 확인을 위해 신원 인증이 요청될 수 있습니다."
+      },
+      "ourCommitment": {
+        "title": "5. 당사의 약속",
+        "content": "• 고급 암호화 시스템으로 회원 데이터를 보호합니다.\n• 공정한 게임 환경과 투명한 운영, 실질적 가치의 프로모션을 제공합니다.\n• 약관은 언제든 업데이트될 수 있으며 변경 내용은 메인 페이지에 공지됩니다."
+      },
+      "contentOwnership": {
+        "title": "6. 콘텐츠 소유권 및 변경 권한",
+        "content": "• KAYA789 내 모든 콘텐츠와 데이터의 권리는 회사 또는 정식 라이선스 파트너에 있습니다.\n• 당사는 사전 고지 없이 서비스 변경, 제한, 중단을 할 수 있습니다.\n• 무단 복제, 배포, 상업적 이용은 엄격히 금지됩니다.\n• 일부 서비스는 지역 법률에 따라 제한될 수 있습니다.\n• 사용자는 최신 약관을 수시로 확인할 책임이 있습니다."
+      }
+    },
+    "aboutContent": {
+      "title": "KAYA789 - 현대 베팅의 새로운 기준",
+      "description": "디지털 엔터테인먼트 시대에 KAYA789은 기술, 속도, 사용자 경험을 중심에 둔 통합 플랫폼입니다. 우리는 공정하고 투명한 플레이 환경을 제공합니다.",
+      "mission": "우리의 미션 - 온라인 베팅의 혁신",
+      "missionDescription": "모든 베팅이 더 나은 승리 경험으로 이어질 수 있도록 빠르고 안전한 시스템을 제공합니다.",
+      "vision": "우리의 비전 - 베팅 4.0 시대 선도",
+      "visionDescription": "KAYA789은 아시아를 대표하는 통합 베팅 플랫폼으로 성장해 엔터테인먼트와 금융 경험을 하나로 연결합니다.",
+      "payment": "유연한 결제수단 - 최대 보안",
+      "paymentDescription": "전자지갑과 계좌이체를 지원하며, 최신 암호화 기술과 다중 인증으로 모든 거래를 빠르고 안전하게 보호합니다.",
+      "products": "다양한 상품 - 무한한 경험",
+      "sportsLine": "스포츠: 경쟁력 있는 배당, 최대 0.5% 캐시백.",
+      "casinoLine": "라이브 카지노: 인터랙티브 UI와 전문 딜러.",
+      "gamesLine": "카드게임·슬롯·복권: 폭넓은 선택과 높은 당첨 기회.",
+      "commitments": "핵심 약속",
+      "transparencyLine": "투명성: 조작 없음, 사기 없음.",
+      "efficiencyLine": "효율성: 빠른 베팅, 신속한 출금, 매력적인 캐시백.",
+      "supportLine": "24/7 지원: 전문 CS팀 상시 대기.",
+      "technologyLine": "첨단 기술: 정기 업데이트로 안정적이고 매끄러운 경험 제공.",
+      "joinUs": "지금 참여하세요"
+    }
+  },
+  "luckyWheel": {
+    "terms": {
+      "rule1": "참가자는 KAYA789에 등록된 계정을 보유해야 합니다.",
+      "rule2": "각 회원은 하루에 1회만 스핀할 수 있습니다.",
+      "rule3": "플레이하려면 당일 최소 1회 입금이 성공해야 합니다.",
+      "rule4": "최소 10,000 입금부터 Lucky Wheel 참여가 가능합니다.",
+      "rule5": "무료 스핀은 누적되지 않으며 매일 00:00(시스템 시간)에 초기화됩니다.",
+      "winSectionTitle": "당첨 이용약관",
+      "winRule1": "모든 당첨금은 출금 전 1배 롤오버(TO)를 충족해야 합니다.",
+      "example1Title": "예시 1",
+      "example1Line1": "회원 A가 100,000을 입금하고 다른 보너스를 받지 않은 상태에서 Lucky Wheel 10,000에 당첨된 경우",
+      "example1Line2": "> 총 잔액 = 100,000 + 10,000 = 110,000",
+      "example1Line3": "> 총 롤오버(TO) = 10,000 (보너스 금액만 TO 적용)",
+      "example2Title": "예시 2",
+      "example2Line1": "회원 B가 100,000을 입금하고 재입금 보너스 20%(10배 TO)를 받은 상태에서 Lucky Wheel 10,000에 당첨된 경우",
+      "example2Line2": "> 총 잔액 = 120,000 + 10,000 = 130,000",
+      "example2Line3": "> 총 롤오버(TO) = 1,200,000 + 10,000 = 1,210,000 (기존 TO + Lucky Wheel TO)",
+      "example2Bullet1": "조작 또는 부정행위가 확인되면 KAYA789은 보너스 잔액을 회수할 권리가 있습니다.",
+      "example2Bullet2": "KAYA789의 모든 결정은 최종적이며 이의를 제기할 수 없습니다."
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<svg width="382" height="39" viewBox="0 0 382 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_ii_408_14947)">
+<g clip-path="url(#paint0_diamond_408_14947_clip_path)" data-figma-skip-parse="true"><g transform="matrix(0.177698 0 0 0.0168345 203.302 19.2412)"><rect x="0" y="0" width="1144.09" height="1128.63" fill="url(#paint0_diamond_408_14947)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1144.09" height="1128.63" transform="scale(1 -1)" fill="url(#paint0_diamond_408_14947)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1144.09" height="1128.63" transform="scale(-1 1)" fill="url(#paint0_diamond_408_14947)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1144.09" height="1128.63" transform="scale(-1)" fill="url(#paint0_diamond_408_14947)" opacity="1" shape-rendering="crispEdges"/></g></g><path d="M1 9.24121C1 4.82293 4.58172 1.24121 9 1.24121H373C377.418 1.24121 381 4.82293 381 9.24121V29.2412C381 33.6595 377.418 37.2412 373 37.2412H9.00001C4.58173 37.2412 1 33.6595 1 29.2412V9.24121Z" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_DIAMOND&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.96862745285034180,&#34;g&#34;:0.94117647409439087,&#34;b&#34;:0.58823531866073608,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:0.92549020051956177,&#34;g&#34;:0.81568628549575806,&#34;b&#34;:0.43529412150382996,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;stopsVar&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.96862745285034180,&#34;g&#34;:0.94117647409439087,&#34;b&#34;:0.58823531866073608,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:0.92549020051956177,&#34;g&#34;:0.81568628549575806,&#34;b&#34;:0.43529412150382996,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;transform&#34;:{&#34;m00&#34;:355.39566040039062,&#34;m01&#34;:0.0,&#34;m02&#34;:25.604316711425781,&#34;m10&#34;:0.0,&#34;m11&#34;:33.669063568115234,&#34;m12&#34;:2.4066786766052246},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;visible&#34;:true}"/>
+<path d="M373 0.741211C377.694 0.741211 381.5 4.54679 381.5 9.24121V29.2412C381.5 33.9356 377.694 37.7412 373 37.7412H9C4.30559 37.7412 0.5 33.9356 0.5 29.2412V9.24121C0.5 4.54679 4.30558 0.741211 9 0.741211H373Z" stroke="url(#paint1_linear_408_14947)"/>
+</g>
+<defs>
+<filter id="filter0_ii_408_14947" x="0" y="0.241211" width="382" height="38" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2.1455"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_408_14947"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-1"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.694118 0 0 0 0 0.47451 0 0 0 0 0.223529 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_408_14947" result="effect2_innerShadow_408_14947"/>
+</filter>
+<clipPath id="paint0_diamond_408_14947_clip_path"><path d="M1 9.24121C1 4.82293 4.58172 1.24121 9 1.24121H373C377.418 1.24121 381 4.82293 381 9.24121V29.2412C381 33.6595 377.418 37.2412 373 37.2412H9.00001C4.58173 37.2412 1 33.6595 1 29.2412V9.24121Z"/></clipPath><linearGradient id="paint0_diamond_408_14947" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F7F096"/>
+<stop offset="1" stop-color="#ECD06F"/>
+</linearGradient>
+<linearGradient id="paint1_linear_408_14947" x1="228.956" y1="38.1194" x2="229.482" y2="1.45653" gradientUnits="userSpaceOnUse">
+<stop offset="0.0432574" stop-color="#EF801F"/>
+<stop offset="0.399036" stop-color="#FDDC13"/>
+<stop offset="0.471153" stop-color="#EF841F"/>
+<stop offset="1" stop-color="#FFEF91"/>
+</linearGradient>
+</defs>
+</svg>
